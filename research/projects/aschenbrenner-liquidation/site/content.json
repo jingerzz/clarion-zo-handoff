@@ -1,0 +1,776 @@
+{
+  "meta": {
+    "asof": "2026-07-30",
+    "levelsTime": "2026-07-30 intraday (12:41 ET long book, 13:46 ET short book) · SKHY addendum 2026-07-31",
+    "title": "The Situational Awareness Unwind",
+    "subtitle": "What happened when one of the largest AI-focused hedge funds was forced to sell everything — and how we'd trade both sides of it."
+  },
+  "tickers": [
+    {
+      "ticker": "CORZ",
+      "company": "Core Scientific",
+      "book": "long",
+      "rank": 1,
+      "verdict": "Top pick — buy the dislocation",
+      "tone": "green",
+      "oneLiner": "A forced seller marked it down through improving fundamentals — one day after AMD signed 15-year leases worth a potential $14B+.",
+      "fundPosition": "Situational Awareness held 26.0M shares ($389M at 3/31) — its most illiquid position, at roughly 2.1 days of average volume. That illiquidity is why the selling hurt so much on the way out.",
+      "story": [
+        {
+          "h": "The setup",
+          "p": [
+            "Core Scientific runs data centers — it used to mine bitcoin, and it's now converting that power capacity into AI hosting under long-term leases. On July 27 it signed its biggest validation yet: leases with AMD covering roughly 530MW across five campuses, 15-year terms, more than $14B in potential contracted revenue, expandable to 2.5GW. The stock's response? It fell to a 3-month low the next day — because its largest non-fundamental holder was being liquidated into the news.",
+            "That's the cleanest version of the pattern we look for in a forced unwind: price falling while the business is visibly improving, for a reason that has nothing to do with the business."
+          ]
+        },
+        {
+          "h": "The numbers",
+          "p": [
+            "Q2 revenue was $164M, up 76% from Q1, with colocation (the AI-hosting business) at $137M versus $78M a quarter earlier. The headline $1.16B net loss is a non-cash warrant accounting artifact — the kind of thing that makes the stock screen terribly while adjusted EBITDA more than quadrupled to $41M. Total leased customer power is now around 1.1GW, which the company frames as more than $24B of potential contracted revenue.",
+            "The honest negative: $4.3B of debt against $1.8B of liquidity, negative book equity, and heavy remaining capex. This is a levered buildout. The AMD deal (with AMD holding step-in rights on the leases) is what makes the leverage financeable."
+          ]
+        },
+        {
+          "h": "Our read",
+          "p": [
+            "The July 29 capitulation stopped almost exactly on the year's heaviest volume shelf near $18 — the market defended real support. Price is now back above the top of the one-year value area, with thin volume overhead, which historically means fast moves if momentum continues. We'd start small in the low $22s, add if it retraces to the $19.70–20.65 gap zone, and be wrong below $16.92. Above, the first trim zone is around $26 and the stretch target is the $30 area."
+          ]
+        }
+      ],
+      "catalysts": [
+        "Site energization milestones toward 437MW+",
+        "AMD lease commencement dates",
+        "Any 8-K on the remaining ~2.1GW AMD framework",
+        "Q3 earnings (October)"
+      ],
+      "risks": [
+        "$4.3B debt vs $1.8B liquidity with heavy capex ahead; negative book equity",
+        "Warrant accounting makes GAAP results look worse than the business",
+        "15-year AMD execution risk with an intermediated lease structure",
+        "Citadel can distribute its block into any rally"
+      ],
+      "sources": [
+        {
+          "label": "Q2-26 10-Q (SEC EDGAR, acc 0001839341-26-000014, filed 7/28/26 — AMD leases in Note 15)",
+          "url": "https://www.sec.gov/edgar/browse/?CIK=CORZ"
+        },
+        {
+          "label": "Q2-26 results press release",
+          "url": "https://www.stocktitan.net/news/CORZ/core-scientific-announces-second-quarter-2026-hjh3n8rv455q.html"
+        },
+        {
+          "label": "AMD deal coverage (CoinDesk, 7/28/26)",
+          "url": "https://www.coindesk.com/business/2026/07/28/core-scientific-lands-amd-ai-deal-as-bitcoin-mining-operation-winds-down"
+        },
+        {
+          "label": "SA 13F holdings (EDGAR acc 0002045724-26-000008)",
+          "url": "https://www.sec.gov/edgar/browse/?CIK=0002045724"
+        },
+        {
+          "label": "WSJ: Citadel buys the portfolio (7/30/26)",
+          "url": "https://www.wsj.com/finance/citadel-buys-situational-awarenesss-stock-portfolio-after-big-losses-in-ai-5117159b"
+        }
+      ]
+    },
+    {
+      "ticker": "BE",
+      "company": "Bloom Energy",
+      "book": "long",
+      "rank": 2,
+      "verdict": "Buy — best fundamentals in the bounce",
+      "tone": "green",
+      "oneLiner": "The fund's biggest common-stock long got cut in half — straight through its own record beat-and-raise quarter.",
+      "fundPosition": "Situational Awareness held 6.5M shares ($879M at 3/31) plus $55M of call options — the fund's largest single-stock long position.",
+      "story": [
+        {
+          "h": "The setup",
+          "p": [
+            "Bloom makes fuel cells that generate electricity on-site — increasingly the fast-deploy power source for AI data centers that can't wait years for grid connections. The stock fell 53% from its June peak into the unwind, and here's the remarkable part: it reported a record quarter with raised guidance on July 28, and the forced selling ran straight through it the next day. A company beating and raising while its stock hits a 3-month low on nearly 3x average volume is the signature of a seller who has no choice."
+          ]
+        },
+        {
+          "h": "The numbers",
+          "p": [
+            "Q2 revenue was $1.07B, up 165% year over year — a record. GAAP EPS of $0.62 versus a loss a year ago, gross margin 33.4%, operating cash flow of $226M, and $2.7B of cash. Management raised full-year revenue guidance to $3.9–4.2B, roughly doubling year over year, and said every major US hyperscaler plus over a dozen neoclouds and AI labs have validated its power solutions.",
+            "The honest negative: at around $207 the stock trades near 75x this year's guided earnings — priced for sustained hyper-growth. And its top three customers were about two-thirds of last year's revenue, so concentration is structural."
+          ]
+        },
+        {
+          "h": "Our read",
+          "p": [
+            "The July 29 low landed exactly on the heaviest-volume shelf of the entire year-long advance (near $157) — maximum-conviction support held. Unlike most of this group, Bloom self-funds: profitable, cash-generative, $2.7B in the bank. In our Fed-tightening stress test it's the only name near the top of both rankings, which is an argument for treating it as the core position of the bounce trade. Start near $206, add in the $186–196 zone, out below $143.69. First trim around $261."
+          ]
+        }
+      ],
+      "catalysts": [
+        "Q2 10-Q filing (August)",
+        "New hyperscaler / neocloud order announcements",
+        "Progress toward the $4.2B guidance top end",
+        "Capacity expansion updates"
+      ],
+      "risks": [
+        "~75x forward earnings — any AI-capex digestion narrative hits hard",
+        "Top-3 customers ≈ 68% of revenue",
+        "Long-duration growth name into a Fed leaning tighter (9/16 FOMC)",
+        "Citadel block distribution can cap rallies"
+      ],
+      "sources": [
+        {
+          "label": "Q2-26 results press release (BusinessWire, 7/28/26)",
+          "url": "https://www.businesswire.com/news/home/20260728460825/en/"
+        },
+        {
+          "label": "Q2-26 earnings call transcript",
+          "url": "https://seekingalpha.com/article/4926584-bloom-energy-corporation-be-q2-2026-earnings-call-transcript"
+        },
+        {
+          "label": "FY2025 10-K (SEC EDGAR, acc 0001628280-26-006516 — customer concentration)",
+          "url": "https://www.sec.gov/edgar/browse/?CIK=BE"
+        },
+        {
+          "label": "SA 13F holdings (EDGAR acc 0002045724-26-000008)",
+          "url": "https://www.sec.gov/edgar/browse/?CIK=0002045724"
+        },
+        {
+          "label": "WSJ: Citadel buys the portfolio (7/30/26)",
+          "url": "https://www.wsj.com/finance/citadel-buys-situational-awarenesss-stock-portfolio-after-big-losses-in-ai-5117159b"
+        }
+      ]
+    },
+    {
+      "ticker": "IREN",
+      "company": "IREN Limited",
+      "book": "long",
+      "rank": 3,
+      "verdict": "Buy — deepest cut, real demand at the lows",
+      "tone": "green",
+      "oneLiner": "Down 57% peak-to-trough despite announcing $2.8B of new AI contracts mid-slide — then the biggest bounce of the group.",
+      "fundPosition": "Situational Awareness held 11.7M shares ($401M at 3/31) — only about a quarter-day of average volume, easily absorbed. The damage came from sentiment, not flow mechanics.",
+      "story": [
+        {
+          "h": "The setup",
+          "p": [
+            "IREN builds and operates renewable-powered data centers — a bitcoin miner pivoting hard into AI cloud services, with a Microsoft contract landed in May. It took the deepest peak-to-trough hit of the six longs, down 57% from late May, even though it announced $2.8B of new AI contracts on July 20 and raised its 2026 annualized-revenue target to over $4B. On July 30 it posted the biggest bounce in the group (+29%), which tells you real buyers were waiting at those levels."
+          ]
+        },
+        {
+          "h": "The numbers",
+          "p": [
+            "Nine-month revenue of $570M, trailing profitability, and a $13.5B market cap against a targeted $4B+ of annualized recurring revenue by year-end — about 3.4x that target if it delivers. The company owns its power and land, which is the moat: grid-connected renewable capacity is the scarcest input in AI infrastructure.",
+            "The honest negative: the ARR target is contracted-pipeline math, not delivered revenue. GPU delivery schedules, energization timelines, and future financing (dilution) are all live execution risks."
+          ]
+        },
+        {
+          "h": "Our read",
+          "p": [
+            "The July 29 flush traversed a thin-volume air pocket exactly as volume-profile theory predicts — fast — and stopped just above the next acceptance shelf near $28. Price is now re-entering the one-year value area from below; holding above $37.72 targets the year's point of control at $42.69 first. Start in the high $36s–37s, add at $32.50–34.50 if it retraces, be wrong below $26.86. We'd trim into $45–46 where the 200-day average looms overhead.",
+            "Disclosure: IREN is an existing long position in our own portfolio (thesis on this site). This brief is the event-driven view; the standing thesis is separate."
+          ]
+        }
+      ],
+      "catalysts": [
+        "Contract-to-revenue conversion vs the >$4B ARR target",
+        "FQ4/FY26 results (Aug/Sep)",
+        "New hyperscaler contracts",
+        "US campus energization milestones"
+      ],
+      "risks": [
+        "ARR targets are pipeline math with GPU-delivery and energization risk",
+        "Capex-heavy buildout → dilution watch",
+        "Bitcoin legacy revenue declining as capacity re-points to AI",
+        "Fed tightening lean pressures long-duration buildouts"
+      ],
+      "sources": [
+        {
+          "label": "FQ3-26 10-Q (SEC EDGAR, filed 5/8/26)",
+          "url": "https://www.sec.gov/edgar/browse/?CIK=IREN"
+        },
+        {
+          "label": "$2.8B contracts / >$4B ARR press release (7/20/26)",
+          "url": "https://iren.gcs-web.com/news-releases/news-release-details/iren-signs-28bn-new-customer-contracts-leading-ai-developers"
+        },
+        {
+          "label": "FQ3-26 earnings call (Microsoft contract, ARR target)",
+          "url": "https://www.fool.com/earnings/call-transcripts/2026/05/08/iren-iren-q3-2026-earnings-call-transcript/"
+        },
+        {
+          "label": "SA 13F holdings (EDGAR acc 0002045724-26-000008)",
+          "url": "https://www.sec.gov/edgar/browse/?CIK=0002045724"
+        },
+        {
+          "label": "WSJ: Citadel buys the portfolio (7/30/26)",
+          "url": "https://www.wsj.com/finance/citadel-buys-situational-awarenesss-stock-portfolio-after-big-losses-in-ai-5117159b"
+        }
+      ]
+    },
+    {
+      "ticker": "CRWV",
+      "company": "CoreWeave",
+      "book": "long",
+      "rank": 4,
+      "verdict": "Buy smaller — the model needs debt markets open",
+      "tone": "amber",
+      "oneLiner": "A $99B revenue backlog and a 52-week low in the same week — but $31–35B of capex this year makes it hostage to credit markets.",
+      "fundPosition": "Situational Awareness held 7.2M shares ($556M at 3/31) plus $141M of call options.",
+      "story": [
+        {
+          "h": "The setup",
+          "p": [
+            "CoreWeave rents GPU compute at hyperscale — nine of the ten leading AI labs outside China are customers, Meta signed a $21B agreement in April, and the revenue backlog hit $99.4B last quarter. It set its 52-week low during the forced unwind, down more than half from its October high. This was already the most out-of-favor name in the group before the liquidation; sentiment, not backlog, drove the decline."
+          ]
+        },
+        {
+          "h": "The numbers",
+          "p": [
+            "Q1 revenue $2.08B, up 112% year over year, with adjusted EBITDA margins around 56% and $2.98B of operating cash flow in the quarter. Guidance calls for $12–13B of revenue this year and an exit run-rate of $18–19B. It even priced an $8.5B debt facility below 6% — the first investment-grade-rated financing backed by AI infrastructure.",
+            "The honest negative: $31–35B of planned capex against $12–13B of revenue. This business model consumes capital faster than it generates it, and the whole flywheel depends on debt markets staying open at reasonable prices. That's precisely what a tightening Fed threatens."
+          ]
+        },
+        {
+          "h": "Our read",
+          "p": [
+            "We like the bounce math but size it smaller than the top three. The July 29 low ($60.55) is the only support structure beneath — below it the stock is in price discovery. Start in the $74–75 zone, add $67.60–72.60, out below $57.09. First trim past $88; the $94–95 area (a dense volume shelf plus both long-term moving averages) is the real test. Watch the next debt print: the rate CoreWeave pays is the market's live verdict on the entire model."
+          ]
+        }
+      ],
+      "catalysts": [
+        "Q2 earnings (~mid-Aug): backlog progression, capex discipline",
+        "New $1B+ customer announcements",
+        "Next debt pricing (the live credit verdict)",
+        "Progress toward 1.7GW active power"
+      ],
+      "risks": [
+        "$31–35B capex vs $12–13B revenue — needs functioning debt markets",
+        "Customer concentration; one renegotiation moves the backlog",
+        "Backlog ≠ revenue: long-tail duration risk if AI compute pricing deflates",
+        "NVIDIA supply and pricing dependence"
+      ],
+      "sources": [
+        {
+          "label": "Q1-26 10-Q (SEC EDGAR, acc 0001769628-26-000222, filed 5/8/26)",
+          "url": "https://www.sec.gov/edgar/browse/?CIK=CRWV"
+        },
+        {
+          "label": "Q1-26 earnings call transcript (company IR, FactSet-corrected)",
+          "url": "https://s205.q4cdn.com/133937190/files/doc_financials/2026/q1/CoreWeave-Inc-CRWV-US-Q1-2026-Earnings-Call-7-May-2026-5_00-PM-ET.pdf"
+        },
+        {
+          "label": "SA 13F holdings (EDGAR acc 0002045724-26-000008)",
+          "url": "https://www.sec.gov/edgar/browse/?CIK=0002045724"
+        },
+        {
+          "label": "WSJ: Citadel buys the portfolio (7/30/26)",
+          "url": "https://www.wsj.com/finance/citadel-buys-situational-awarenesss-stock-portfolio-after-big-losses-in-ai-5117159b"
+        }
+      ]
+    },
+    {
+      "ticker": "APLD",
+      "company": "Applied Digital",
+      "book": "long",
+      "rank": 5,
+      "verdict": "Buy smallest — cheapest per contracted dollar, most financing-dependent",
+      "tone": "amber",
+      "oneLiner": "An $8B company sitting on ~$36B of contracted 15-year lease revenue — with $5B of secured debt stacked above the equity.",
+      "fundPosition": "Situational Awareness held 13.5M shares ($320M at 3/31).",
+      "story": [
+        {
+          "h": "The setup",
+          "p": [
+            "Applied Digital builds AI data-center campuses and leases them out on long-term take-or-pay contracts. It fell 53% from late May into the unwind — running straight through its own fiscal-year report (revenue up 167%) — then bounced 21% when Citadel took the book. Around 1.4GW of contracted capacity translates to roughly $36B of total contracted lease revenue, against an $8B market cap. Per contracted dollar, it's the cheapest name in the group."
+          ]
+        },
+        {
+          "h": "The numbers",
+          "p": [
+            "Fiscal Q4 revenue of $259M, up 407% year over year; $4.2B of cash against $5.0B of debt after two senior-secured notes offerings. New this quarter: three 15-year leases totaling 810MW with a single hyperscaler (~$20B contracted), plus an additional 150MW lease with CoreWeave. 175MW is already live at its flagship North Dakota campus.",
+            "The honest negative: that debt is senior and secured, meaning equity holders are last in line. The tenant chain concentrates heavily in CoreWeave, making APLD effectively a levered derivative of CoreWeave's credit. And the share count has grown materially through the buildout."
+          ]
+        },
+        {
+          "h": "Our read",
+          "p": [
+            "Unlike Bloom or IREN, APLD never actually broke its volume structure — the decline was a rotation within the year's accepted value range, and it's currently sitting on the single highest-volume price of the year (~$27.4). That means less snap-back energy but also well-defined risk. Start $27.78–28.19, add $25.35–26.50, out below $21.52 (a value-area break would invalidate the setup). Trim into $33.60, stretch to the $36–39 zone. Size it smallest of the six."
+          ]
+        }
+      ],
+      "catalysts": [
+        "Lease commencements converting GW to billed revenue",
+        "Naming/diversifying the second hyperscaler tenant",
+        "Rate on the next notes offering",
+        "FQ1-27 results (~Oct)"
+      ],
+      "risks": [
+        "$5.0B secured debt above the equity; history of dilution",
+        "Tenant concentration — a levered play on CoreWeave's credit",
+        "Take-or-pay only as good as the counterparty over 15 years",
+        "Fed tightening raises the cost of the capital this model consumes"
+      ],
+      "sources": [
+        {
+          "label": "FY2026 results press release (7/27/26)",
+          "url": "https://ir.applieddigital.com/news-events/press-releases/detail/159/applied-digital-reports-fiscal-fourth-quarter-and-full-year"
+        },
+        {
+          "label": "FY2026 10-K (SEC EDGAR, acc 0001144879-26-000048, filed 7/29/26)",
+          "url": "https://www.sec.gov/edgar/browse/?CIK=APLD"
+        },
+        {
+          "label": "+150MW CoreWeave lease press release",
+          "url": "https://ir.applieddigital.com/news-events/press-releases/detail/128/"
+        },
+        {
+          "label": "SA 13F holdings (EDGAR acc 0002045724-26-000008)",
+          "url": "https://www.sec.gov/edgar/browse/?CIK=0002045724"
+        },
+        {
+          "label": "WSJ: Citadel buys the portfolio (7/30/26)",
+          "url": "https://www.wsj.com/finance/citadel-buys-situational-awarenesss-stock-portfolio-after-big-losses-in-ai-5117159b"
+        }
+      ]
+    },
+    {
+      "ticker": "SNDK",
+      "company": "Sandisk",
+      "book": "long",
+      "rank": 6,
+      "verdict": "Starter only — earnings binary in days",
+      "tone": "amber",
+      "oneLiner": "The best numbers in the group and the trade that actually blew up the fund — with a make-or-break earnings print in early August.",
+      "fundPosition": "Situational Awareness held 1.1M shares ($724M) plus $389M of call options at 3/31 — $1.11B total, the fund's largest position by dollars. The memory-supercycle thesis behind it (alongside SK hynix, held offshore) is what sank the fund.",
+      "story": [
+        {
+          "h": "The setup",
+          "p": [
+            "Sandisk makes NAND flash memory — spun off from Western Digital in early 2025 and riding a datacenter storage supercycle. The stock round-tripped roughly $200B of market cap in five weeks: down 58% from its June high to the July 29 low, then +24% on the Citadel news. It ranks last on our long list not because of the business — the numbers are the best in the group — but because buying it means re-underwriting the exact crowded trade that just destroyed a $24B fund, days before earnings."
+          ]
+        },
+        {
+          "h": "The numbers",
+          "p": [
+            "Fiscal Q3: revenue $5.95B, up 251% year over year; gross margin 78.4%; GAAP net income $3.6B — EPS of $23. Datacenter revenue grew 645%. Zero debt, $3.7B of cash, a buyback authorized, and guidance for $30–33 of EPS next quarter. At around $1,260, that's roughly 10x annualized forward earnings.",
+            "The honest negative: 78% gross margins are historically unsupportable in NAND. The market isn't pricing earnings power — it's pricing how long the cycle holds, and that's decided by SK hynix and Samsung supply discipline, not by Sandisk."
+          ]
+        },
+        {
+          "h": "Our read",
+          "p": [
+            "July's crash happened on rising earnings expectations — a pure multiple/durability repricing. Current price sits in a thin-volume air pocket ($1,050–1,350), which cuts both ways: fast moves in either direction. The early-August print, with its $30–33 EPS bar and FY27 pricing commentary, is the decisive event. Our strong preference: wait for the print, or only pay the $1,020–1,120 shelf just above the year's heaviest upper-volume support. If entering the current zone at all, treat it as a light trade, not a position. Hard stop $870.31 — below the volume shelf, the cycle thesis is broken.",
+            "Disclosure: we are long SK hynix (SKHY) in our own portfolio — the other half of the same memory trade. We are talking our book here, and you should weigh that."
+          ]
+        }
+      ],
+      "catalysts": [
+        "FQ4-26 earnings + FY27 guide (early Aug — the decisive event)",
+        "NAND contract-pricing datapoints",
+        "New long-term pricing agreements",
+        "Buyback execution at these levels"
+      ],
+      "risks": [
+        "This IS the broken crowded trade — the July decline was a durability repricing",
+        "Earnings imminent: even a beat can sell off on soft FY27 NAND commentary",
+        "78% gross margins historically unsustainable; supply discipline decides",
+        "Highest volatility in the group (ATR ~15% of price) — size at a fraction of normal"
+      ],
+      "sources": [
+        {
+          "label": "FQ3-26 results press release (4/30/26)",
+          "url": "https://www.sandisk.com/company/newsroom/press-releases/2026/2026-04-30-sandisk-reports-fiscal-third-quarter-2026-financial-results"
+        },
+        {
+          "label": "FQ3-26 10-Q (SEC EDGAR, acc 0001628280-26-029401)",
+          "url": "https://www.sec.gov/edgar/browse/?CIK=SNDK"
+        },
+        {
+          "label": "FQ3-26 earnings call transcript",
+          "url": "https://www.fool.com/earnings/call-transcripts/2026/04/30/sandisk-sndk-q3-2026-earnings-transcript/"
+        },
+        {
+          "label": "SA 13F holdings (EDGAR acc 0002045724-26-000008)",
+          "url": "https://www.sec.gov/edgar/browse/?CIK=0002045724"
+        },
+        {
+          "label": "WSJ: Citadel buys the portfolio (7/30/26)",
+          "url": "https://www.wsj.com/finance/citadel-buys-situational-awarenesss-stock-portfolio-after-big-losses-in-ai-5117159b"
+        }
+      ]
+    },
+    {
+      "ticker": "SKHY",
+      "company": "SK hynix (ADS)",
+      "book": "long",
+      "rank": 7,
+      "verdict": "Buy the retest or the reclaim — nothing in between",
+      "tone": "amber",
+      "oneLiner": "The fund's most famous long never appeared in its 13F — until SK hynix listed on Nasdaq three weeks ago. The cheapest multiple in either book, 16 sessions of U.S. tape, and a strict rule about when to touch it.",
+      "fundPosition": "SK hynix was the fund's named memory long — CNBC's report on the blowup cited “AI infrastructure investments such as SK Hynix,” and the memory-supercycle bet on SK hynix and Sandisk is what sank the fund. But it never appeared in the 13F: the Korean-listed shares aren't a 13(f) security, so the position lived offshore, size unreported. It became directly tradeable in the U.S. on July 10, 2026, when SK hynix listed sponsored ADSs on Nasdaq as SKHY (10 ADSs = 1 common share).",
+      "story": [
+        {
+          "h": "The setup",
+          "p": [
+            "This name is the reason the addendum exists. SK hynix is the share leader in high-bandwidth memory — the HBM chips that sit next to every AI accelerator — and it was Situational Awareness's most famous long. You just couldn't see it in the filings, and until three weeks ago you couldn't easily trade it in a U.S. account either. That changed on July 10, when SK hynix listed American Depositary Shares on Nasdaq under SKHY and the fund's signature trade became a ticker anyone can buy.",
+            "The business itself just printed the best quarter in its history: revenue of ₩79.3 trillion, up 257% year over year, a 76% operating margin, HBM4 entering mass production, and long-term agreements locking in demand visibility. The stock sold off anyway — because the print missed estimates, and because when a memory company earns 76% margins, the market starts pricing the cycle turning rather than the quarter that just happened. After the reset, SKHY trades at roughly 8× trailing earnings — the cheapest multiple of any name in this research, with the standard memory-stock warning attached: the multiple always looks cheapest at the top of the cycle."
+          ]
+        },
+        {
+          "h": "The tape — 16 sessions old",
+          "p": [
+            "SKHY's entire U.S. history fits in three weeks, and it has been violent. The ADSs were priced off a $149 reference, opened in the 160s, and ran to $194.80 by July 14 on peak memory-supercycle enthusiasm. Then the unwind: down 36% in eleven sessions to a $124.80 capitulation low on July 29, as the earnings miss landed on top of forced selling in the fund's most famous position. On July 30 — the day the Citadel sale was reported — it snapped back 17.5% to close at exactly $149.00, the listing price to the penny.",
+            "July 31 is the bar we care about. The stock opened up another 7%, tagged $162.65, then sold off all day to close at $143.75 — back below the listing price. That is distribution into the bounce: someone large is using strength to sell. With Citadel holding an inherited block and every debut-week buyer from the $166–177 zone trapped overhead, supply is layered above this market. The mitigating fact is liquidity: roughly $139 billion of notional traded in 16 sessions — deeper than any other name in this research — so the supply can actually clear."
+          ]
+        },
+        {
+          "h": "Our read",
+          "p": [
+            "On the merits, SKHY is the purest expression of the thesis the forced seller was famous for: the cheapest multiple in either book, in the part of memory (HBM) where demand is contracted rather than hoped for. Sandisk is the same trade at a different price — SNDK trades near 10× forward guided earnings, SKHY near 8× trailing with HBM leadership. The tension is that 76% margins invite a supply response, and an 8× P/E is no protection if forward earnings halve. That tension is the trade.",
+            "So we'd buy it — with a sequencing rule instead of a price target. Do nothing between $135 and $149: that's no-man's-land, and the July 31 fade says supply is still working there. Accumulate a retest of the $127–135 capitulation zone if the market offers it, or chase only a volume-backed reclaim of $149–151.50. A reclaim of the listing price would be the tell that the memory trade survived the fund that made it famous — and it would upgrade the Sandisk setup at the same time, because the two names move as one.",
+            "Be honest about the error bars: 16 sessions of U.S. trading is not a data set. Our levels engines refused to run on it — correctly — so every level here is hand-computed and provisional, and the ATR-proxy is about 14% of price, the widest in this research. Halve normal size on that fact alone."
+          ]
+        }
+      ],
+      "catalysts": [
+        "Monthly DRAM/NAND contract pricing — the cycle verdict, month by month",
+        "HBM4 ramp and allocation news",
+        "Samsung capex signals — the supply response to 76% margins",
+        "SNDK FQ4 print (early Aug) — direct read-through; same trade, correlated ~1",
+        "Q3 results (October, Korea time)",
+        "Citadel distribution completion"
+      ],
+      "risks": [
+        "Peak-cycle risk IS the thesis risk: 76% margins invite a supply response, and an 8× P/E provides no protection if forward earnings halve",
+        "Layered supply overhead: Citadel's inherited block plus trapped debut-week buyers from the $166–177 zone",
+        "16 sessions of history — every level is low-confidence and hand-computed; our levels engines declined this name outright",
+        "The Korean session leads the ADS overnight, and won FX adds noise that U.S.-only tooling won't see"
+      ],
+      "sources": [
+        {
+          "label": "SK hynix newsroom: Nasdaq ADS listing (7/10/26)",
+          "url": "https://news.skhynix.com/en/skhynix-lists-adrs-on-nasdaq/"
+        },
+        {
+          "label": "424B4 ADS prospectus (SEC EDGAR, acc 0001193125-26-299963)",
+          "url": "https://www.sec.gov/edgar/browse/?CIK=SKHY"
+        },
+        {
+          "label": "Q2 2026 results (SK hynix newsroom, 7/28/26)",
+          "url": "https://news.skhynix.com/en/q2-2026-business-results/"
+        },
+        {
+          "label": "CNBC: the fund's losses, naming SK hynix (7/30/26)",
+          "url": "https://www.cnbc.com/2026/07/30/leopold-aschenbrenners-hedge-fund-is-facing-steep-ai-losses.html"
+        },
+        {
+          "label": "WSJ: Citadel buys the portfolio (7/30/26)",
+          "url": "https://www.wsj.com/finance/citadel-buys-situational-awarenesss-stock-portfolio-after-big-losses-in-ai-5117159b"
+        }
+      ]
+    },
+    {
+      "ticker": "ORCL",
+      "company": "Oracle",
+      "book": "short",
+      "rank": 1,
+      "verdict": "Thesis short — sell the bounce, not the low",
+      "tone": "orange",
+      "oneLiner": "The fund's best trade, and the one short thesis still alive: AI capex funded by leverage, with a ~$40B raise flagged and free cash flow negative.",
+      "fundPosition": "The largest single-name short in the 13F put book: $1.07B notional at 3/31. Oracle collapsed 67% from its September 2025 high to its July 28 low — this trade worked.",
+      "story": [
+        {
+          "h": "The setup",
+          "p": [
+            "Oracle's problem isn't demand — remaining performance obligations hit $638B, up 363% year over year. The problem is how it's being funded: $55.7B of capex last fiscal year, negative free cash flow, and management flagging roughly $40B of additional debt or equity raising ahead. It's the purest public-market expression of 'AI buildout funded by leverage' — exactly the exposure a tightening Fed stresses through credit channels. A new CEO mid-transition at maximum capex intensity adds execution uncertainty.",
+            "Today it's squeezing higher as Citadel covers the short book it just inherited. That covering rally is the opportunity, not the invalidation."
+          ]
+        },
+        {
+          "h": "Why the easy money is gone",
+          "p": [
+            "After a 63% decline, Oracle trades at about 21x trailing earnings with a 1.6% dividend yield and $638B of contracted backlog. The valuation short is over. What remains is a funding-stress short: the bet that the ~$40B raise prices badly, or that credit markets balk at the buildout. That's a real thesis — but it demands patience on entry, because you're pressing into the year's densest support shelf at current prices."
+          ]
+        },
+        {
+          "h": "Our read",
+          "p": [
+            "The trade only works from the covering rally. At current levels (~$127) the risk/reward is mediocre — the tool's own numbers say so. Wait for the squeeze to carry it into $140.50–149.00, short there against a hard stop at $152.59, and target a retest of the $114.50 low first, then the $98 area where there's no volume memory below. From the preferred entry zone the risk/reward approaches 6-to-1. If it never bounces that far, let it go — chasing a short at support is how covering rallies get paid for.",
+            "The kill switch: a debt raise that prices well, or capex discipline from new management. The bear case dies the day management blinks on capex."
+          ]
+        }
+      ],
+      "catalysts": [
+        "The flagged ~$40B raise — terms are the whole game",
+        "FQ1-27 results (Sep)",
+        "RPO conversion rate",
+        "9/16 FOMC (funding-cost channel)"
+      ],
+      "risks": [
+        "Citadel can cover $1B+ patiently — sustained buying pressure",
+        "$638B RPO converting faster than expected",
+        "No longer contrarian at 21x — a well-priced raise is a squeeze catalyst",
+        "Dividend and buyback capacity if capex gets cut"
+      ],
+      "sources": [
+        {
+          "label": "FY26 10-K (SEC EDGAR, acc 0001193125-26-277521, filed 6/22/26)",
+          "url": "https://www.sec.gov/edgar/browse/?CIK=ORCL"
+        },
+        {
+          "label": "FQ4-26 earnings release (Oracle IR)",
+          "url": "https://www.oracle.com/news/announcement/q4fy26-earnings-release-2026-06-10/"
+        },
+        {
+          "label": "SA 13F put book (EDGAR acc 0002045724-26-000008)",
+          "url": "https://www.sec.gov/edgar/browse/?CIK=0002045724"
+        },
+        {
+          "label": "WSJ: Citadel buys the portfolio (7/30/26)",
+          "url": "https://www.wsj.com/finance/citadel-buys-situational-awarenesss-stock-portfolio-after-big-losses-in-ai-5117159b"
+        }
+      ]
+    },
+    {
+      "ticker": "ADBE",
+      "company": "Adobe",
+      "book": "short",
+      "rank": 2,
+      "verdict": "Tactical short — active now; the thesis short is over",
+      "tone": "red",
+      "oneLiner": "The only name still moving in the fund's original direction: a 27%-in-a-month squeeze deflating now that the forced buyer is gone.",
+      "fundPosition": "The one software short named publicly (CNBC): 'short positions in software companies such as Adobe moved sharply against it.' True shorts never appear in 13F filings — the squeeze itself is the evidence of size.",
+      "story": [
+        {
+          "h": "The setup",
+          "p": [
+            "Adobe bottomed at its 52-week low in mid-June, then squeezed 27.6% in a single month — that was Situational Awareness being forced to buy back its short. On July 30, with the book sold to Citadel and the forced buyer gone, Adobe was the only name in either book falling: down almost 6%. The squeeze premium is deflating.",
+            "This is a flow trade, not a fundamental call. The distinction matters for how long to hold it and where to quit."
+          ]
+        },
+        {
+          "h": "Why the thesis short is dead",
+          "p": [
+            "The 'AI kills Adobe' bet isn't showing up in the numbers: revenue up 13%, annualized recurring revenue of $27.1B up 12.5%, heavy buybacks shrinking the share count — at 13.5x trailing earnings. Analysts have started flipping to 'Adobe benefits from AI.' Below roughly $210 you're no longer harvesting squeeze premium; you're re-underwriting the disruption thesis at 11x earnings against 13% growth. Decline that bet unless September's report shows real deceleration."
+          ]
+        },
+        {
+          "h": "Our read",
+          "p": [
+            "Short the current zone ($247.85–248.19 — the year's highest-volume price, tested from above), add into $253.40–258.00 on any covering echo, hard stop $274.52 (above the squeeze high — if the market carries Adobe up there without the forced buyer, the trade is simply wrong). Cover half into $229.50–221.50, the rest toward $210.90–195.00. Expect this to play out in 2–4 weeks; it's a mean-reversion trade toward the pre-squeeze acceptance zone, not a campaign.",
+            "Disclosure: we hold a small long position in Adobe in our own portfolio under a separate, longer-horizon framework. This tactical short brief and that position coexist because they answer different questions on different clocks. We're publishing the research as-is."
+          ]
+        }
+      ],
+      "catalysts": [
+        "Squeeze-flow exhaustion (a close above $266.28 kills the trade)",
+        "FQ3-26 earnings (~mid-Sep)",
+        "AI-monetization disclosures (Firefly/Express ARR)",
+        "Buyback pace in the next 10-Q"
+      ],
+      "risks": [
+        "13.5x is deep value for a 13% grower — activist/LBO/mega-buyback headlines are live risks",
+        "The 'Adobe wins from AI' upgrade cycle may continue",
+        "An ARR beat in September ends the trade instantly",
+        "Citadel inherited this short — their covering is a bid under the stock"
+      ],
+      "sources": [
+        {
+          "label": "FQ2-26 10-Q (SEC EDGAR, filed 6/15/26 — revenue and ARR)",
+          "url": "https://www.sec.gov/edgar/browse/?CIK=ADBE"
+        },
+        {
+          "label": "CNBC: Aschenbrenner's fund facing steep AI losses (7/30/26 — Adobe short named)",
+          "url": "https://www.cnbc.com/2026/07/30/leopold-aschenbrenners-hedge-fund-is-facing-steep-ai-losses.html"
+        },
+        {
+          "label": "WSJ: Citadel buys the portfolio (7/30/26)",
+          "url": "https://www.wsj.com/finance/citadel-buys-situational-awarenesss-stock-portfolio-after-big-losses-in-ai-5117159b"
+        }
+      ]
+    },
+    {
+      "ticker": "SMH",
+      "company": "VanEck Semiconductor ETF",
+      "book": "short",
+      "rank": 3,
+      "verdict": "Hedge only — not an alpha short",
+      "tone": "blue",
+      "oneLiner": "The fund's largest put line ($2B notional). As a standalone short it's weak; as a hedge against the long book's shared AI-capex factor, it's the natural instrument.",
+      "fundPosition": "The single largest line in the put book: $2.04B notional at 3/31 — an index-level bet against the AI-semiconductor complex. It finally worked in July: down 20% in a month.",
+      "story": [
+        {
+          "h": "The setup",
+          "p": [
+            "SMH holds 25 US-listed semiconductor names, dominated by NVIDIA, Broadcom, and TSMC. Shorting it is a macro statement about AI capex, not company analysis. The fund's July payoff came after months of put decay — and today the ETF squeezed nearly 7% as those puts unwind through Citadel.",
+            "Here's the role we'd actually give it: every long in the dislocation book (Bloom, Core Scientific, IREN, Applied Digital) is levered to the same AI-datacenter capex cycle. An SMH short hedges that common factor without betting against any single company's catalyst."
+          ]
+        },
+        {
+          "h": "Our read",
+          "p": [
+            "The squeeze has carried SMH back to the top of its one-year value range (~$527). Rejection here is the entry trigger: short $537–538, add into $565.80–574.20 on a fuller squeeze, stop $591.18. Below, the air is thin — acceptance is sparse between the July low ($503.63) and the 200-day average near $450, so a breakdown travels fast. Cover half at $503.60–484.00, the rest toward $449.50–430.40.",
+            "Sizing rule: as a hedge, size it to your long book's semiconductor beta — not to this trade's own risk/reward. And know what you're shorting: the best balance sheets in the complex, at an already-corrected price, into NVIDIA earnings in late August. That's why it's a hedge, not an alpha bet."
+          ]
+        }
+      ],
+      "catalysts": [
+        "NVDA FQ2-27 (late Aug) — an index-level event",
+        "AMD Q2 (early Aug)",
+        "9/16 FOMC",
+        "Citadel distribution completion"
+      ],
+      "risks": [
+        "You're shorting the index the Citadel covering flow is buying",
+        "NVDA earnings can gap SMH through any stop",
+        "July already delivered a full ATR-multiple decline — mean-reversion risk is elevated",
+        "If expressed in puts, theta: decay killed the fund's position for months before July paid"
+      ],
+      "sources": [
+        {
+          "label": "SA 13F put book (EDGAR acc 0002045724-26-000008 — largest line in the filing)",
+          "url": "https://www.sec.gov/edgar/browse/?CIK=0002045724"
+        },
+        {
+          "label": "WSJ: Citadel buys the portfolio (7/30/26)",
+          "url": "https://www.wsj.com/finance/citadel-buys-situational-awarenesss-stock-portfolio-after-big-losses-in-ai-5117159b"
+        }
+      ]
+    },
+    {
+      "ticker": "AVGO",
+      "company": "Broadcom",
+      "book": "short",
+      "rank": 4,
+      "verdict": "Avoid — the thesis was internally inconsistent",
+      "tone": "gray",
+      "oneLiner": "AI revenue doubled to $10.8B and the stock barely fell in the July rout — the clearest relative-strength signal in the entire short book.",
+      "fundPosition": "$1.01B put notional at 3/31. Broadcom fell just 0.6% over the rout month while the semiconductor index fell 20% — the market telling you which name it refuses to sell.",
+      "story": [
+        {
+          "h": "Why we're passing",
+          "p": [
+            "The fund was short NVIDIA (merchant GPUs), short Broadcom (the custom-chip alternative to merchant GPUs), and long the memory and power complex that serves both. That's internally inconsistent: if AI compute demand persists in any form, one of those semi shorts has to be wrong. Broadcom's custom-silicon franchise is precisely what wins in a world where hyperscalers optimize costs away from expensive merchant GPUs.",
+            "The quarter confirmed it: AI revenue of $10.8B, roughly doubled year over year. The stock fell on the print — expectations — and then simply stopped falling while everything around it collapsed. Relative strength through a forced liquidation is the market's honest opinion.",
+            "The only bear leg is the multiple (62x trailing, inflated by acquisition accounting). There's no squeeze premium to harvest (the month was flat), no funding stress (it's a cash machine), no disruption story (it's the disruptor). A short needs a reason; this one doesn't have one. If anything, Broadcom belongs on the long watchlist if it breaks back inside its value range below ~$377."
+          ]
+        }
+      ],
+      "catalysts": [
+        "FQ3-26 report (early Sep) — likely another AI-revenue double",
+        "New hyperscaler ASIC win announcements",
+        "Index flows in a $1.8T mega-cap",
+        "Citadel covering"
+      ],
+      "risks": [
+        "If shorted anyway: strongest fundamental momentum in the book against you",
+        "Every benchmark owns it — passive flows are a constant bid",
+        "Covering flow from the inherited put book"
+      ],
+      "sources": [
+        {
+          "label": "FQ2-26 earnings (CNBC, 6/3/26 — AI revenue $10.8B)",
+          "url": "https://www.cnbc.com/2026/06/03/broadcom-avgo-earnings-report-q2-2026.html"
+        },
+        {
+          "label": "SA 13F put book (EDGAR acc 0002045724-26-000008)",
+          "url": "https://www.sec.gov/edgar/browse/?CIK=0002045724"
+        },
+        {
+          "label": "WSJ: Citadel buys the portfolio (7/30/26)",
+          "url": "https://www.wsj.com/finance/citadel-buys-situational-awarenesss-stock-portfolio-after-big-losses-in-ai-5117159b"
+        }
+      ]
+    },
+    {
+      "ticker": "NVDA",
+      "company": "NVIDIA",
+      "book": "short",
+      "rank": 5,
+      "verdict": "Avoid — the de-rating already happened sideways",
+      "tone": "gray",
+      "oneLiner": "A year of flat price against growing earnings quietly compressed the multiple to 31.8x — the bears' work got done without paying the bears.",
+      "fundPosition": "$1.57B put notional at 3/31 — the second-largest line in the put book. The puts died of time decay, not direction: NVIDIA went essentially nowhere for a year.",
+      "story": [
+        {
+          "h": "Why we're passing",
+          "p": [
+            "The instructive fact about NVIDIA is that it spent a year in a range while earnings kept growing — record $81.6B revenue last quarter, dividend raised, buyback expanded. Flat price plus growing earnings equals silent multiple compression: it now trades around 31.8x trailing, a market-plus multiple for the most profitable hardware franchise in history. The bear case (custom-chip substitution, capex digestion, China) is real but slow — it shows up as further quiet compression over quarters, not as a crash that pays a put buyer.",
+            "Today it squeezed just 2% — the smallest move in the short book — because there was the least forced positioning left to unwind. A year of two-sided trade built a dense volume balance around the current price: nothing to harvest in either direction, with an earnings print every 90 days as catalyst risk against you and a buyback underneath.",
+            "Dead money with a buyback is the worst possible profile for a short. It only gets interesting below $173.49 — the floor of the year's value range — where the market would be proving the breakdown first. Let price do that before paying for the bet."
+          ]
+        }
+      ],
+      "catalysts": [
+        "FQ2-27 earnings (late Aug) — an $80B+ print with a raised guide gaps it",
+        "Buyback support",
+        "Any easing headline (NVDA is the index's rate proxy)",
+        "Citadel covering residue"
+      ],
+      "risks": [
+        "If shorted anyway: negative carry against a cash monster with a buyback",
+        "Earnings every 90 days is recurring gap risk",
+        "Below-value entry doesn't exist yet — the setup hasn't formed"
+      ],
+      "sources": [
+        {
+          "label": "FQ1-27 results (NVIDIA newsroom, 5/20/26 — record $81.6B revenue)",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-first-quarter-fiscal-2027"
+        },
+        {
+          "label": "SA 13F put book (EDGAR acc 0002045724-26-000008)",
+          "url": "https://www.sec.gov/edgar/browse/?CIK=0002045724"
+        },
+        {
+          "label": "WSJ: Citadel buys the portfolio (7/30/26)",
+          "url": "https://www.wsj.com/finance/citadel-buys-situational-awarenesss-stock-portfolio-after-big-losses-in-ai-5117159b"
+        }
+      ]
+    },
+    {
+      "ticker": "AMD",
+      "company": "Advanced Micro Devices",
+      "book": "short",
+      "rank": 6,
+      "verdict": "Do not short — the thesis was just refuted",
+      "tone": "gray",
+      "oneLiner": "A put on AMD was a bet its AI ramp disappoints. AMD just signed 15-year, gigawatt-scale capacity leases. That's the opposite datapoint — with earnings days away.",
+      "fundPosition": "$0.97B put notional at 3/31. AMD fell 20% in the rout, then ripped +13.6% on July 30 — the biggest move in the short book — on short-covering plus the Core Scientific deal news.",
+      "story": [
+        {
+          "h": "Why we're passing",
+          "p": [
+            "On July 27, AMD signed leases with Core Scientific for roughly 530MW of data-center capacity across five campuses — 15-year terms, around $14B in potential contracted value, expandable to 2.5GW, with AMD holding step-in rights. Companies don't lock up gigawatt-scale physical capacity for 15 years unless they have demand visibility to match. For a short thesis built on 'AMD's AI ramp disappoints,' that's a direct, primary-source refutation.",
+            "The structure argues the same way: a one-day round trip from 20% down to +13.6% back into the year's newly-formed acceptance zone near $480–530 is a failed breakdown — bullish structure, not a short setup. Add that earnings land in early August, the stock moves 8% on an average day, and a properly-placed stop sits 22% away, and the geometry alone disqualifies the trade.",
+            "The multiple (164x trailing) is the bear's only leg, but trailing earnings badly lag the MI-series ramp — the same trap as shorting NVIDIA on trailing numbers in 2023. If Q2 disappoints, there will be time to short the reaction with the print known. Pre-positioning here is donation."
+          ]
+        }
+      ],
+      "catalysts": [
+        "Q2-26 earnings (early Aug)",
+        "MI-series customer announcements — the CORZ deal suggests more coming",
+        "Citadel covering the $1B put-equivalent",
+        "Index and momentum flows"
+      ],
+      "risks": [
+        "If shorted anyway: 22% stop distance in the highest-volatility name in the book",
+        "Earnings binary within days",
+        "Failed-breakdown structure is against you"
+      ],
+      "sources": [
+        {
+          "label": "CORZ Q2-26 10-Q Note 15 — the AMD leases (SEC EDGAR, acc 0001839341-26-000014)",
+          "url": "https://www.sec.gov/edgar/browse/?CIK=CORZ"
+        },
+        {
+          "label": "AMD-Core Scientific deal coverage (CoinDesk, 7/28/26)",
+          "url": "https://www.coindesk.com/business/2026/07/28/core-scientific-lands-amd-ai-deal-as-bitcoin-mining-operation-winds-down"
+        },
+        {
+          "label": "SA 13F put book (EDGAR acc 0002045724-26-000008)",
+          "url": "https://www.sec.gov/edgar/browse/?CIK=0002045724"
+        },
+        {
+          "label": "WSJ: Citadel buys the portfolio (7/30/26)",
+          "url": "https://www.wsj.com/finance/citadel-buys-situational-awarenesss-stock-portfolio-after-big-losses-in-ai-5117159b"
+        }
+      ]
+    }
+  ]
+}

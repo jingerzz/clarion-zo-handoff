@@ -1,0 +1,47 @@
+{
+ "note": "Partial session bar for 2026-07-30 (snapshot ~12:11-12:41 ET); daily CSVs end 2026-07-29. Source: Robinhood get_equity_fundamentals + get_equity_quotes, retrieved 2026-07-30 16:11-16:41 UTC.",
+ "bars": {
+  "BE": {
+   "open": 186.01,
+   "high": 215.74,
+   "low": 185.88,
+   "last": 207.23,
+   "volume": 21358132
+  },
+  "SNDK": {
+   "open": 1135.03,
+   "high": 1268.4,
+   "low": 1124.5793,
+   "last": 1259.485,
+   "volume": 15345615
+  },
+  "CRWV": {
+   "open": 68.34,
+   "high": 75.695,
+   "low": 67.6,
+   "last": 75.41,
+   "volume": 27998152
+  },
+  "IREN": {
+   "open": 32.5,
+   "high": 37.83,
+   "low": 32.32,
+   "last": 37.6901,
+   "volume": 43778228
+  },
+  "CORZ": {
+   "open": 19.7,
+   "high": 22.55,
+   "low": 19.69,
+   "last": 22.08,
+   "volume": 14392975
+  },
+  "APLD": {
+   "open": 25.44,
+   "high": 28.56,
+   "low": 25.35,
+   "last": 28.135,
+   "volume": 16426059
+  }
+ }
+}

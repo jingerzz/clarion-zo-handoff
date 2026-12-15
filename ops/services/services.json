@@ -1,0 +1,35 @@
+[
+  {
+    "label": "sec-indexer",
+    "mode": "process",
+    "entrypoint": "sec-indexer",
+    "env_vars": {
+      "CLARION_DATA_ROOT": "/home/workspace/clarion"
+    },
+    "notes": "Background SEC EDGAR filing indexer; uses platform identity token (never set literal $ZO_API_KEY in env_vars)."
+  },
+  {
+    "label": "ollama",
+    "mode": "process",
+    "entrypoint": "/usr/local/bin/ollama serve",
+    "env_vars": {
+      "OLLAMA_HOST": "127.0.0.1:11434",
+      "OLLAMA_KEEP_ALIVE": "60m",
+      "OLLAMA_MODELS": "/root/.ollama/models"
+    },
+    "notes": "Local zero-cost LLM inference daemon for bulk SEC indexing (gemma4:26b MoE with use_mmap=false, num_thread=40, num_batch=1024, think=false)."
+  },
+  {
+    "label": "historical-index-api",
+    "mode": "http",
+    "local_port": 3000,
+    "entrypoint": "bun run /home/workspace/historical-index-api/server/server.ts",
+    "notes": "Serves historical DJIA/S&P 500/Nasdaq daily closes from DuckDB."
+  },
+  {
+    "label": "memory-backup-daemon",
+    "mode": "process",
+    "entrypoint": "/usr/bin/python3 /usr/local/bin/memory-backup-daemon.py",
+    "notes": "Background backup daemon paired with daily 1am ET zip backup automation."
+  }
+]

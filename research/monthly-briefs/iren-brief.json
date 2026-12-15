@@ -1,0 +1,225 @@
+{
+  "generated_at": "2026-12-05T14:08:48Z",
+  "period": "Q1 FY27 REPORTED Nov 5, 2026 (quarter ended Sep 30, 2026) — revenue $228M (beat $221.7M consensus), AI Cloud $200M (+182% QoQ), net loss $(263)M, EPS $(0.66) vs $(0.49) est. The >$4B ARR target moved from Dec 31, 2026 to Jan 31, 2027 (may extend to end-Feb) on a Microsoft-requested network reconfiguration and supplier timing. Next: Q2 FY27 report ~early March 2027 — the ARR-to-revenue conversion verdict.",
+  "priceDate": "2026-12-04",
+  "priceSource": "Closing price, Nasdaq (via yfinance). Dec 4, 2026 close $14.48 (-11.16% on 76.8M shares) — sold off with the whole neocloud complex on a WSJ report that OpenAI ended November with ~$50B annualized revenue (flat for two months, ~20% below internal Q4 target), a surprise November payrolls contraction, and bitcoin -10% to a 2.75-year low; Citi's same-day Buy initiation ($26 PT) could not offset. Month path from the Nov 5 brief: $21.71 (Nov 4) -> $18.03 (Nov 5, -17% pre-print on Bloomberg's Microsoft-oversight report; results after close) -> $21.64 (Nov 6, +20% post-print) -> $19.73 (Nov 10, PT-cut cascade: Goldman $50->$30, JPM $65->$55, Cantor $99->$47) -> $18.17 (Nov 13, Jensen Huang resigned as Nvidia CEO Nov 12) -> $14.41 (Nov 19) -> $11.82 (Nov 20, -18.0%, 52-week low; Nasdaq -5.3%, NVDA -14%, sector capitulation) -> $14.64 (Nov 23, +23.9% on Huang's reinstatement) -> $12.85 (Nov 25, AGM give-back) -> $13.61 (Nov 27) -> $14.89 (Nov 30) -> $15.78 (Dec 1, B. Riley cut $64->$50 Buy) -> $16.26 (Dec 2, Nvidia earnings beat) -> $16.30 (Dec 3) -> $14.48 (Dec 4). Net -33.3% over the month; 52-week range $11.34-$70.71; YTD roughly -56%.",
+  "gpu_fleet": "CONVERSION BEGAN BUT THE MILESTONE MOVED: Q1 FY27 (10-Q, Nov 5): AI Cloud revenue $200M — AI Cloud Services $135M + AI Cloud Lease revenue $65M (first lease revenue; prior quarter $71M + nil) — and operating ARR doubled to ~$1B. Horizon 1 (50MW) in service for Microsoft with NVIDIA Exemplar Cloud status; Horizons 2-4 progressed to LATE-STAGE CONSTRUCTION, not delivered — the >$4B contracted ARR target moved from Dec 31, 2026 to Jan 31, 2027 (may extend to end-Feb 2027) on a customer-requested (Microsoft) network reconfiguration on the Horizon 1 cluster plus supplier timing. Company maintains the >$4B ARR is fully contracted and fully funded (cash + committed GPU financing + prepayments cover the remaining capex of the 0.3GW (IT) program behind it). Contracting kept improving post-quarter: five-year contract at ~$22M/IT-MW with 90% of GPU capex prepaid; short-term contract at $40M/IT-MW; H100s contracted at double prior pricing; Q1+Q4 signings priced +11% (3-yr) / +12% (5-yr). Platform: >30,000 acres, >5GW secured power, >35GW speculative development pipeline; air-cooled retrofits at Childress and Mackenzie; liquid-cooled construction underway at Sweetwater 1; new liquid-cooled DCs commenced at the 100MW Mackenzie site; civil works license secured for 300MW Badajoz (Spain); early-stage at Sweetwater 2, Kiowa, Bundey.",
+  "ai_revenue": "Q1 FY27 (10-Q): total revenue $228M (+66% QoQ; beat $221.7M consensus); AI Cloud $200M (+182% QoQ; 88% of revenue; AI Cloud segment gross margin 86%); Adjusted EBITDA $66M (vs $19M in Q4 FY26). Revenue backlog +22% QoQ to $20.3B, ~two-thirds with investment-grade counterparties (Microsoft ~48% of backlog per third-party math). Forward book: >$4B contracted ARR, targeted operational Jan 31, 2027 (may slip to end-Feb). Customer roster: Microsoft, NVIDIA + 13 other customers; expanded the Leading Frontier AI Lab contract post-quarter. D&A rising with the fleet: $148M in Q1 (vs $85M in Q1 FY26); finance expense $73M in Q1.",
+  "btc_revenue": "Q1 FY27 Bitcoin mining revenue $28M (vs $67M in Q4 FY26, -58% QoQ; vs $233M in Q1 FY26). Wind-down on track per the FY26 10-K plan (fully decommissioned by Dec 2026). NEW PRESSURE: bitcoin broke down in early December — $45,358 on Dec 4 and ~$42.5K on Dec 5 (yfinance), a 2.75-year low, DOWN THROUGH the thesis's $50K kill-condition threshold. Mitigant: mining is nearly wound down and IREN holds zero BTC, so exposure is only the residual mining revenue tail — but the kill condition's 'sustained below $50K for 60+ days' clock has started while a residual mining fleet still runs.",
+  "hash_rate": "Wind-down continuing: mining revenue fell to $28M in Q1 FY27 (from $67M in Q4 FY26). FY26 exit: 23.2 EH/s installed (380MW) at June 30, 2026, from 46 EH/s at Dec 2025. Full decommissioning targeted by Dec 2026 (10-K).",
+  "btc_holdings": "Zero — daily liquidation policy; no Bitcoin held on balance sheet",
+  "cash": "Q1 FY27 10-Q (Sep 30, 2026, unaudited): cash $3,522M + restricted cash $2,256M ($2,208M current + $48M non-current) — unrestricted cash down $2.4B in the quarter as capex ran (PP&E net doubled to $12,344M). Debt carrying value $9,897M ($950M current + $8,947M non-current; up ~$2.3B QoQ) + finance leases $311M. Deferred revenue $2,544M (customer prepayments, up from $1,843M). Total assets $20,613M (incl $6B data-center assets on 20-year useful lives); total liabilities $15,497M; stockholders' equity $5,116M. Shares issued and outstanding 406,865,943 (vs 380,193,608 at June 30 — +7.0% in the quarter; yfinance now shows 424.4M incl post-quarter ATM). Operating cash flow +$529M in Q1 — customer prepayments are funding the build. FUNDING PLAN (Q1 release): $15B remaining planned FY27 capex — $9B covered by cash + committed GPU financing + prepayments; $6B to be raised (target GPU financing, prepayments, data-center financing, corporate sources) SUBJECT TO MARKET CONDITIONS. At $14.48, that $6B carries heavy dilution risk; debt is already compounding (finance expense $73M in Q1 vs interest income $51M).",
+  "Sweetwater_status": "Childress, TX: Horizon 1 (50MW) in service for Microsoft (NVIDIA Exemplar status); Horizons 2-4 in LATE-STAGE CONSTRUCTION — delivery now lands inside the Jan 31, 2027 ARR window (may extend to end-Feb), following a Microsoft-requested network reconfiguration on Horizon 1 and supplier timing (co-CEO Daniel Roberts, Nov 5 call). Sweetwater 1: liquid-cooled data-center construction well underway; Sweetwater 2: early-stage. ERCOT Batch Zero conditional inclusion (Sep 8, 2026) for the 2GW Sweetwater Hub stands — but the Q1 10-Q risk factors now explicitly cite 'ERCOT's announced amendments to the approval process for large load interconnection requests and the comprehensive verification and audit of all data centers advancing through ERCOT's interconnection process ordered by the Governor of Texas' — the new Texas political regime is now a filed risk, not just a headline. International: Badajoz (Spain, 300MW) civil works license secured; new liquid-cooled DCs commenced at Mackenzie (100MW); Bundey (Australia, 800MW) early-stage, 2028. AGM (Nov 24; 8-K filed Dec 1): Christopher Guzowski re-elected; shareholder approvals to repurchase shares under the Prepaid Forward and Capped Call Transactions; KPMG Australia appointed Australian statutory auditor.",
+  "key_Risks": [
+    "ARR SLIP — THE CENTRAL RISK MOVED RIGHT: the >$4B ARR milestone moved from Dec 31, 2026 to Jan 31, 2027, possibly end-Feb (Q1 8-K), on a Microsoft-requested network reconfiguration on Horizon 1 + supplier timing; Horizons 2-4 are late-stage construction, not delivered. The conversion verdict now lands on the Q2 FY27 print (March 2027). Every slip compounds the funding-gap math.",
+    "MICROSOFT CONCENTRATION UNDER STRAIN: Bloomberg (Nov 5) reported Microsoft is tightening oversight of GPU cloud partners and reducing third-party neocloud usage while expanding its own DCs (unconfirmed by Microsoft); CFO Amy Hood attributed the $45.2B capex quarter to 'some third-party capacity deliveries we expected in Q1 [being] delayed'; a Nov 4 report tied IREN's Childress delays to Microsoft's capex shortfall. Microsoft is ~48% of the $20.3B backlog and the $9.7B anchor — a slowdown, renegotiation, or insourcing shift is thesis-breaking.",
+    "TEXAS POLICY NOW A FILED RISK: the Q1 10-Q cites the Governor of Texas's ordered comprehensive verification and audit of all data centers in ERCOT's interconnection process plus ERCOT's announced amendments to large-load interconnection approvals. No formal moratorium has been enacted against permitted projects, but the audit adds approval-time risk to Sweetwater 1-2 and the Texas pipeline; UBS estimated ~30% of expected 2028 US data-center additions could be at risk from construction pauses (Reuters, Nov 5).",
+    "FY27 FUNDING GAP, SHARPER EDGES: $15B remaining planned FY27 capex — $9B covered (cash + committed GPU financing + prepayments), $6B uncommitted 'subject to market conditions' (Q1 release). Debt carrying value rose ~$2.3B in Q1 to $9,897M + $311M finance leases; finance expense $73M in Q1. At $14.48 (~$6.1B market cap, yfinance 424.4M shares), new equity is brutally dilutive — shares already rose 7.0% during Q1 (380.2M -> 406.9M) and ~14% since April.",
+    "AI DEMAND SIGNAL SOFTENED: WSJ (Dec 3) — OpenAI ended November at ~$50B annualized revenue, flat for two months and ~20% below its internal Q4 target; Gartner predicts 80% of neoclouds absorbed/gone by 2030. IREN's signed $20.3B backlog is untouched by this, but the uncontracted FY28+ story (and the multiple) is exposed.",
+    "GPU DEPRECIATION ECONOMICS (the live short thesis): economic GPU life ~3yrs vs 4-6yr accounting lives; D&A stepped up to $148M in Q1. The company now discloses $6B of data-center assets on 20-year useful lives (Q1 release) — helpful on DC assets, silent on GPU refresh economics. Hardware-refresh test arrives FY28+; watch for depreciation-schedule changes.",
+    "BTC KILL-CONDITION PRESSURE: bitcoin $45,358 (Dec 4) and ~$42.5K (Dec 5) — below the $50K threshold, with the 60-day clock running while a residual mining tail still produces ~$28M/quarter. Mitigant: zero BTC held, wind-down completes Dec 2026; exposure ends with the hardware.",
+    "Short interest 28.3% of float (115.2M shares, yfinance) — up from ~22.7% pre-earnings; drawdown pressure and squeeze fuel both rise. Mirantis resale overhang ~11.9M shares (~$476M at registration) persists.",
+    "Execution + international build risk: Sweetwater 1 liquid-cooled commissioning, Mackenzie new builds, Badajoz (Spain) and Bundey (Australia) are first international builds; supplier timing already slipped one milestone — more slips are possible.",
+    "Sentiment/validation: sell-side PTs collapsed to the $26-$55 range (Citi initiation $26 Buy; Goldman $30 Neutral; Cantor $47; B. Riley $50 Buy; JPM $55 Overweight) vs consensus averages still printing ~$56-58 (Benzinga 21 analysts; TipRanks 3-mo avg $56.50). The lagging consensus still implies ~3-4x upside from $14.48, but the freshest marks anchor far lower — the tape prices a materially impaired ARR-conversion story."
+  ],
+  "recent_filings": [
+    {
+      "date": "2026-12-01",
+      "form": "8-K",
+      "description": "2026 AGM results (meeting Nov 24): Christopher Guzowski re-elected; shareholders approved repurchases of ordinary shares under the Prepaid Forward Transactions and Capped Call Transactions; say-on-pay approved; KPMG Australia appointed Australian statutory auditor. Read directly from EDGAR (0001140361-26-046374); queued for indexing."
+    },
+    {
+      "date": "2026-11-05",
+      "form": "10-Q",
+      "description": "Q1 FY27 (quarter ended Sep 30, 2026): revenue $228M; AI Cloud $200M ($135M services + $65M lease); mining $28M; net loss $(263)M, EPS $(0.66); Adjusted EBITDA $66M; cash $3,522M + restricted $2,256M; debt $9,897M + $311M finance leases; deferred revenue $2,544M; PP&E $12,344M; equity $5,116M; shares 406.87M; operating CF +$529M. Risk factors now cite the Texas Governor-ordered ERCOT audit + ERCOT process amendments. Numbers read directly from EDGAR (0001878848-26-000066); indexing was IN PROGRESS at brief time."
+    },
+    {
+      "date": "2026-11-05",
+      "form": "8-K",
+      "description": "Q1 FY27 results release (Ex 99.1): AI Cloud $200M (+182% QoQ, 86% gross margin); backlog +22% QoQ to $20.3B (~2/3 IG); >$4B ARR target moved to Jan 31, 2027 (may extend end-Feb), fully contracted and fully funded for the 0.3GW program; $15B remaining FY27 capex — $9B covered, $6B to raise subject to market conditions; post-quarter contracts: 5-yr ~$22M/IT-MW with 90% GPU capex prepaid, short-term $40M/IT-MW, H100 at double prior pricing. Numbers read directly from EDGAR (0001878848-26-000065); indexing was IN PROGRESS at brief time."
+    },
+    {
+      "date": "2026-10-13",
+      "form": "DEF 14A",
+      "description": "Definitive proxy for the 2026 AGM (held Nov 24, 2026). Filed with a DEFA14A supplement and the annual report to shareholders (ARS) the same day."
+    },
+    {
+      "date": "2026-08-27",
+      "form": "10-K",
+      "description": "FY2026 annual report (audited, year ended June 30, 2026): revenue $707.0M; AI Cloud $128.8M; net loss $(702.6)M (incl $638.8M impairments); cash $5,895.6M + restricted $1,723.9M; debt principal $7,705.6M; shares 394,058,648 (Aug 14). INDEXED (0001878848-26-000052)."
+    },
+    {
+      "date": "2026-08-13",
+      "form": "8-K",
+      "description": "Horizon 1 (50MW, GB300 NVL72) delivered to and ACCEPTED by Microsoft — service term/invoicing live under the $9.7B 5-yr contract; NVIDIA Exemplar Cloud status. INDEXED (0001140361-26-032638)."
+    }
+  ],
+  "news": [
+    {
+      "date": "2026-12-04",
+      "title": "-11.2% to $14.48 — WSJ: OpenAI revenue stalls at ~$50B annualized; Citi initiates Buy $26 into the selling",
+      "summary": "WSJ reported (evening Dec 3) that OpenAI ended November with ~$50B annualized revenue — flat for two months and ~20% below its internal Q4 target. Neoclouds sold off hard (CoreWeave -12%, Nebius ~-8%, IREN -11.2% to $14.48 on 76.8M shares), compounded by a surprise November payrolls contraction and bitcoin -10% to a 2.75-year low ($45.4K). Citi initiated coverage the same day at Buy/$26 (Michael Rollins: the >$4B ARR target 'is well-financed' while flagging the $6B capital need through FY27) — the market read it as confirmation the ceiling has reset, not a catalyst. Bitcoin's breakdown also puts IREN's residual mining tail under the thesis's $50K kill threshold ($42.5K on Dec 5)."
+    },
+    {
+      "date": "2026-11-23",
+      "title": "November arc: $11.82 52-week low (Nov 20) then +23.9% — the Jensen Huang saga and sector capitulation set the tape",
+      "summary": "Mid-month Nvidia CEO Jensen Huang resigned (Nov 12) over reported personal conduct and was reinstated Nov 23 — IREN slid from $19.48 (Nov 12) to $14.41 (Nov 19), then collapsed -18.0% to $11.82 on Nov 20 in a sector-wide rout (Nasdaq -5.3%, Nvidia -14%, bitcoin -5%; no IREN-specific news; intraday 52-wk low ~$11.34). Huang's Nov 23 reinstatement drove the +23.9% relief bounce to $14.64. Institutional Q3 filings showed heavy exits (CalSTRS -22.4M shares; Situational Awareness -11.2M) while Citadel added +5.75M."
+    },
+    {
+      "date": "2026-11-10",
+      "title": "PT-cut cascade post-print: Goldman $50->$30 Neutral, JPM $65->$55, Cantor $99->$47; CCBI downgrades to Neutral (Nov 11)",
+      "summary": "Analysts marked down after the Nov 5 report pushed the Microsoft timeline and exposed the $6B funding gap. B. Riley followed Dec 1 ($64->$50, still Buy; FQ2 adj-EBITDA estimate cut $222M->$57M). Citi's Dec 4 initiation at $26 Buy is now the freshest mark. Consensus averages (~$56-58) lag the freshest $26-$55 marks."
+    },
+    {
+      "date": "2026-11-05",
+      "title": "Q1 FY27 print: -17% to $18.03 pre-print on Microsoft-oversight report; results after close — revenue beat, EPS miss, ARR slipped to Jan/Feb",
+      "summary": "Bloomberg reported Microsoft is tightening oversight of GPU cloud partners (IREN among them) as Childress delays contributed to Microsoft's capex shortfall ($45.2B spent; CFO Amy Hood: 'some third-party capacity deliveries we expected in Q1 were delayed'). After the close: revenue $228M (beat $221.7M est), AI Cloud $200M (+182% QoQ, 86% GM), net loss $(263)M, EPS $(0.66) vs $(0.49) est; >$4B ARR target moved from year-end to Jan 31, 2027 (may slip to end-Feb) on a Microsoft-requested network reconfiguration + supplier timing; $15B remaining FY27 capex with $6B uncommitted. Stock +20% to $21.64 on Nov 6."
+    },
+    {
+      "date": "2026-11-24",
+      "title": "AGM: KPMG Australia appointed statutory auditor; buyback approvals for prepaid-forward/capped-call shares",
+      "summary": "At the Nov 24 AGM (8-K filed Dec 1): Christopher Guzowski re-elected; shareholders approved company repurchases under the Prepaid Forward Transactions (293.8M for) and Capped Call Transactions (289.0M for); say-on-pay approved; KPMG Australia appointed as Australian statutory auditor — a fresh audit relationship relevant to lender confidence given the leverage and prior dilution."
+    },
+    {
+      "date": "2026-10-21",
+      "title": "300MW Spanish campus advance; Q1 FY27 results set for Nov 5",
+      "summary": "IREN announced it will advance a 300MW Spanish campus (Nostrum/Badajoz) under a Europe sovereign-AI framing. By the Q1 print, IREN had secured the Badajoz civil works license and started new liquid-cooled DC construction at the 100MW Mackenzie site."
+    }
+  ],
+  "management_highlights": "Q1 FY27 (Nov 5) split the same way FY26 did — delivery proof vs. milestone slip. DELIVERED: AI Cloud revenue $200M (+182% QoQ; $135M services + $65M lease — first lease revenue), 86% AI Cloud gross margin, Adjusted EBITDA $66M (vs $19M), operating ARR doubled to ~$1B, backlog +22% to $20.3B (~2/3 investment-grade), Horizon 1 in service for Microsoft with NVIDIA Exemplar status. Contracting kept improving: post-quarter 5-yr contract ~$22M/IT-MW with 90% GPU capex prepaid, short-term $40M/IT-MW, H100s at double prior pricing; Q1+Q4 signings +11%/+12% (3-yr/5-yr). SLIPPED: the >$4B ARR milestone moved from Dec 31, 2026 to Jan 31, 2027 (may extend end-Feb) on a Microsoft-requested network reconfiguration on Horizon 1 + supplier timing; Horizons 2-4 are late-stage construction, not delivered. FUNDING: $15B remaining FY27 capex — $9B covered (cash + committed GPU financing + prepayments), $6B to raise subject to market conditions; balance sheet at Sep 30: cash $3,522M + restricted $2,256M, debt $9,897M (+$2.3B QoQ) + $311M finance leases, deferred revenue $2,544M, PP&E $12,344M (doubled QoQ), equity $5,116M, shares 406.9M (+7.0% in the quarter). Operating cash flow +$529M — customer prepayments are funding the build. Texas risk is now filed in the 10-Q risk factors (Governor-ordered ERCOT audit + process amendments). Platform: >30k acres, >5GW secured power, >35GW speculative pipeline; Sweetwater 1 liquid-cooled construction underway; Mackenzie new builds; Badajoz licensed; Bundey early-stage. Mining wound down further ($28M Q1 revenue; BTC broke $50K in early Dec).",
+  "analyst_Notes": "PRICE ACTION (since Nov 5 brief, $21.71): $18.03 (Nov 5, -17% pre-print on Bloomberg's Microsoft-oversight report; Q1 results after close) -> $21.64 (Nov 6, +20% post-print) -> $19.73 (Nov 10, PT-cut cascade) -> $18.17 (Nov 13; Huang resigned Nov 12) -> $11.82 (Nov 20, -18.0%, 52-week low close on sector capitulation) -> $14.64 (Nov 23, +23.9% on Huang reinstated) -> $12.85 (Nov 25) -> $14.89 (Nov 30) -> $16.26 (Dec 2, Nvidia beat) -> $14.48 (Dec 4, -11.2% on the OpenAI revenue-stall report). Net -33.3% for the month. The stock is FAR BELOW every historical framework level: the $35-45 full-position zone, the down-ladder ($33/$31/$29/$27 — which would have filled on the November descent IF the GTCs were still live; CHECK FILLS IN TASTYTRADE FIRST), and the old bear target ($22).\n\nWHAT CHANGED (FUNDAMENTAL): (1) Q1 FY27 print: revenue beat, EPS miss, ARR milestone slipped to Jan 31, 2027 (may end-Feb), Horizons 2-4 late-stage construction; (2) $20.3B backlog (+22%), operating ARR ~$1B, first lease revenue ($65M), 86% AI Cloud GM — conversion visibly STARTED; (3) funding plan sharpened: $15B remaining capex, $9B covered, $6B uncommitted subject to market conditions; (4) debt +$2.3B in Q1 to $9.9B; shares +7.0% in the quarter (406.9M; yfinance 424.4M now); (5) Texas risk filed in the 10-Q (Governor-ordered ERCOT audit); (6) BTC broke $50K ($42.5K Dec 5) — kill-condition clock started on the residual mining tail; (7) sell-side reset to $26-$55; (8) scenario framework re-underwritten: Bear $10/30% · Base $32/50% · Bull $85/20% — PW $36.00 (from Bear $22/30 · Base $60/50 · Bull $125/20, PW $61.60). Base halved for the slip, Microsoft uncertainty, and funding terms; bear set below the Nov 20 low.\n\nWHAT PERSISTS (RISK): (1) conversion verdict moves to the Q2 FY27 print (March 2027); (2) GPU depreciation economics unresolved (refresh test FY28+); (3) dilution structural (ATM continuing — shares +14% since April); (4) Mirantis overhang ~$476M; (5) Microsoft concentration ~48% of backlog amid reported neocloud insourcing.\n\nRISK/REWARD: PW target $36.00 vs $14.48 — ~149% implied upside, conditional on conversion landing and the $6B closing on survivable terms. Per DEPLOYMENT-CHECKLIST: no accumulation decisions on price alone. Decision gates: (a) verify whether the standing $33/$31/$29/$27 GTCs filled during the November descent; (b) Jan 31, 2027 ARR milestone (or its slip); (c) Q2 FY27 print (early March 2027) — recognized revenue must close the gap to ARR; (d) the $6B financing terms.",
+  "valuation": {
+    "currentPrice": 14.48,
+    "marketCap": "~$6.1B at $14.48 (424,357,381 shares per yfinance, incl post-quarter ATM; 406,865,943 issued and outstanding at Sep 30 per the Q1 10-Q). Down from ~$16.5B at the Oct 5 brief and ~$8.6B at the Nov 5 brief.",
+    "enterpriseValue": "~$12.6B (market cap $6.1B + debt $9.897B + finance leases $0.311B - cash $3.522B; restricted cash of $2.256B excluded as GPU-financing collateral — netting it against the related debt would lower EV to ~$10.4B; figures per the Q1 FY27 10-Q at Sep 30, 2026).",
+    "ntmRevenue": "NTM (FY2027) recognized revenue ~$1.5-2.5B realistic ramp: Q1 actual $228M (AI Cloud $200M); >$4B contracted ARR targeted operational Jan 31, 2027 (may slip to end-Feb), converting to recognized revenue through the year as Horizons 2-4 commission and customers accept; lease revenue has started ($65M in Q1). The Q2 FY27 print (March 2027) is the conversion verdict.",
+    "evNtmRev": "~5-8x NTM recognized revenue (~$1.5-2.5B); ~3.2x on contracted ARR ($4B). TIKR: ~2.0x forward sales vs a 3-year average of 5.3x — the multiple has compressed to the floor of its history.",
+    "probWeightedPT": 36.0,
+    "priceDate": "2026-12-04",
+    "priceNote": "Closing price, Nasdaq (via yfinance). Dec 4, 2026 close $14.48 (-11.16%). Month: $21.71 (Nov 4) -> $18.03 (Nov 5) -> $21.64 (Nov 6) -> $11.82 (Nov 20 low) -> $16.30 (Dec 3) -> $14.48 (Dec 4). Net -33.3% over the month; 52-week range $11.34-$70.71.",
+    "scenarios": [
+      {
+        "label": "Bear",
+        "priceTarget": 10,
+        "probability": 30,
+        "methodology": "DECEMBER RE-UNDERWRITE (post Q1 print): ARR slips past Feb 2027 or Microsoft renegotiates/insources; the $6B raise lands mostly in equity at $12-15 (shares toward ~470-500M); the OpenAI-type demand wobble persists; stock retests/breaks the $11.82 November low. CUT $22->$10: the print confirmed the slip was real (not headline noise), Microsoft friction is documented in both companies' disclosures, and the funding gap now closes at a far lower price. $10 prices a permanent de-rate below the panic low.",
+        "keyDrivers": [
+          "ARR milestone slips beyond Feb 2027 or Microsoft slows/renegotiates the $9.7B ramp; reported third-party neocloud insourcing confirmed",
+          "$6B FY27 funding closed with majority equity at ~$12-15 — ~15-20% further dilution",
+          "OpenAI/foundation-model demand wobble persists; the uncontracted FY28 story repriced",
+          "GPU hardware-refresh compresses contracted pricing; depreciation schedules force impairments",
+          "Texas ERCOT audit delays Sweetwater 1-2 permits/energization beyond 2028"
+        ]
+      },
+      {
+        "label": "Base",
+        "priceTarget": 32,
+        "probability": 50,
+        "methodology": "DECEMBER RE-UNDERWRITE: conversion is visibly underway (Q1 AI Cloud $200M, 86% GM, lease revenue started, operating ARR ~$1B) and the >$4B ARR lands Jan-Feb 2027 on EXISTING contracts; the $6B closes via GPU/DC financing + prepayments with measured ATM. CUT $60->$32 (roughly halved): the milestone slip, Microsoft friction (~48% of backlog), and 9% marginal debt in a falling tape justify marking the base to a level consistent with the freshest sell-side (between Citi's fresh $26 Buy and JPM's $55). ~4-5x contracted ARR EV.",
+        "keyDrivers": [
+          "Horizons 2-4 deliver and >$4B ARR operational by Jan 31, 2027 (end-Feb at the outside)",
+          "Q2 FY27 (March 2027) print shows recognized revenue visibly closing the gap to ARR",
+          "$6B closed via equipment/data-center financing + prepayments + measured ATM without a distressed raise",
+          "Contracted pricing holds (~$22M/IT-MW 5-yr, 90% prepaid); mining wind-down completes Dec 2026",
+          "Texas ERCOT audit proves procedural — Sweetwater timeline holds (construction Q4 2027)"
+        ]
+      },
+      {
+        "label": "Bull",
+        "priceTarget": 85,
+        "probability": 20,
+        "methodology": "DECEMBER RE-UNDERWRITE: conversion lands on time, NVIDIA exercises the $2.1B equity right, the Texas audit proves cosmetic, the OpenAI scare fades as foundation-model demand reaccelerates, and the 28.3% short float squeezes from an oversold base. CUT $125->$85 — even the bull must clear a harder demand and financing bar than a month ago.",
+        "keyDrivers": [
+          "NVIDIA exercises the full $2.1B equity right (up to 600,000 GPUs) — price and demand signal",
+          "ARR-to-revenue conversion lands early; Q2 FY27 recognized revenue converges on ARR",
+          "Texas audit ruled procedural; Sweetwater 1-2 energization on schedule; ERCOT Base Load status holds",
+          "Demand reacceleration after the OpenAI wobble; sector re-rates with CoreWeave/Nebius",
+          "Short squeeze: 28.3% float short from the $11.82 capitulation low"
+        ]
+      }
+    ],
+    "analysts": [
+      {
+        "firm": "Citi (Michael Rollins)",
+        "rating": "Buy (initiated)",
+        "priceTarget": 26,
+        "note": "Initiated Dec 4, 2026 — the freshest mark on the Street. '>$4B ARR target is well-financed' while flagging $6B of capital needed through FY27; values GPUs/DCs as financing flexibility; models higher cost of debt and equity."
+      },
+      {
+        "firm": "B. Riley (Nick Giles)",
+        "rating": "Buy",
+        "priceTarget": 50,
+        "note": "CUT $64->$50 (Dec 1); trimmed FQ2 adj-EBITDA estimate $222M->$57M on the Microsoft reconfiguration and delivery timing. Third cut this quarter ($91->$64->$50)."
+      },
+      {
+        "firm": "Goldman Sachs",
+        "rating": "Neutral",
+        "priceTarget": 30,
+        "note": "CUT $50->$30 (Nov 7) post-print."
+      },
+      {
+        "firm": "JPMorgan (Richard Choe)",
+        "rating": "Overweight",
+        "priceTarget": 55,
+        "note": "CUT $65->$55 (Nov 9). (The prior brief's 'Underweight $46' entry was a stale earlier-cycle mark — current reporting shows Overweight $55.)"
+      },
+      {
+        "firm": "Cantor Fitzgerald",
+        "rating": "n/a",
+        "priceTarget": 47,
+        "note": "CUT $99->$47 (Nov 9) as the Microsoft deployment slipped."
+      },
+      {
+        "firm": "CCB International",
+        "rating": "Downgraded to Neutral",
+        "priceTarget": null,
+        "note": "Downgraded from Outperform on Nov 11, 2026 post-print."
+      },
+      {
+        "firm": "Consensus (Benzinga, 21 analysts)",
+        "rating": "Buy",
+        "priceTarget": 58.29,
+        "note": "18 Buy / 3 Hold; range $14-$99. TipRanks 3-month average $56.50. Consensus still implies ~3-4x upside from $14.48 but has lagged the freshest $26-$55 marks all the way down."
+      }
+    ],
+    "entryPoints": [
+      {
+        "level": "FRAMEWORK BROKEN",
+        "ceiling": "< $25",
+        "rationale": "Stock at $14.48 (Dec 4) — below the Nov-5-brief bear target ($22), the down-ladder rungs ($33/$31/$29/$27), and the $35-45 full-position zone. ACTION REQUIRED: verify in TastyTrade whether the standing down-ladder GTCs filled during the November descent ($27 rung crossed Nov 19-20; all rungs crossed by Nov 20). The discount is earned by real new risks (ARR slip, Microsoft friction, funding at $14), not just price."
+      },
+      {
+        "level": "DECISION GATE",
+        "ceiling": "Jan 31, 2027 ARR milestone + Q2 FY27 print (March 2027)",
+        "rationale": "The >$4B ARR milestone (may slip to end-Feb) and the Q2 FY27 report — recognized revenue vs ARR, Microsoft ramp status, $6B financing terms — decide whether $14.48 is a value entry or a value trap. No new accumulation decisions before the funding terms are known."
+      },
+      {
+        "level": "PROVISIONAL ACCUMULATE",
+        "ceiling": "$11 - $15 (conditional)",
+        "rationale": "Against the re-underwritten PW target ($36.00) the stock is ~60% undervalued — actionable per DEPLOYMENT-CHECKLIST only if (a) the ARR milestone lands Jan-Feb 2027, (b) the $6B closes on survivable terms, and (c) Microsoft friction stays contained. Position-building requires evidence in hand, not a cheaper price."
+      },
+      {
+        "level": "RICH",
+        "ceiling": "> $32",
+        "rationale": "New base case ($32). Requires the March-2027 ARR-to-revenue convergence. Trim toward max position limits."
+      }
+    ],
+    "honestView": {
+      "summary": "DECEMBER UPDATE (Dec 5 brief): The November framework has been overtaken by the print it awaited. Q1 FY27 (Nov 5) split: conversion STARTED — AI Cloud revenue $200M (+182% QoQ), first lease revenue $65M, 86% gross margin, operating ARR doubled to ~$1B, backlog +22% to $20.3B — but the milestone SLIPPED: the >$4B ARR target moved from Dec 31, 2026 to Jan 31, 2027 (may extend to end-Feb) on a Microsoft-requested network reconfiguration on Horizon 1 plus supplier timing, and Horizons 2-4 are late-stage construction, not delivered. Microsoft is now documented friction: Bloomberg reported tighter oversight of GPU cloud partners and third-party neocloud insourcing; Microsoft's own CFO attributed its capex quarter to delayed third-party deliveries. The funding plan sharpened: $15B remaining FY27 capex, $9B covered, $6B uncommitted 'subject to market conditions' — debt already rose $2.3B in the quarter to $9.9B, shares rose 7% to 406.9M (424.4M by yfinance now), and at $14.48 new equity is punishing. Two macro shocks hit the tape: the Nvidia leadership crisis (Huang resigned Nov 12, reinstated Nov 23) drove the stock to an $11.82 capitulation low, and the WSJ's OpenAI revenue-stall report (Dec 3) drove the Dec 4 -11.2% close at $14.48. Bitcoin broke $50K ($42.5K Dec 5) — below the thesis kill threshold on the residual mining tail (wind-down completes Dec 2026, zero BTC held). Scenario framework re-underwritten: Bear $10/30% · Base $32/50% · Bull $85/20% — probability-weighted $36.00 (from $61.60). The thesis now hangs on THREE verifiable events: (1) the ARR milestone landing Jan-Feb 2027, (2) the March-2027 Q2 print showing recognized revenue closing the gap to ARR, and (3) the $6B financing closing on survivable terms. Original FY26 analysis follows.\n\nNOVEMBER UPDATE (Nov 5 brief): The October framework has been overtaken by events. The stock fell 48% in a month to $21.71 (Nov 4 close) — below the old bear target of $28 — on two shocks that were NOT in the thesis a month ago. (1) THE MIDTERMS: Democrats won both chambers of Congress and Texas elected Gov. Gina Hinojosa on an immediate data-center-moratorium platform. IREN's 2027+ growth engine (the 2GW Sweetwater Hub) is in Texas; Childress (where the Microsoft Horizon 1-4 deployments live) reportedly carries zero moratorium exposure, so today's revenue machine is intact but tomorrow's expansion is in political crosshairs. (2) THE CAPEX SIGNAL: Microsoft trimmed its AI spending outlook to ~$170B and a report tied IREN to Microsoft's lower AI capex last quarter — landing on the thesis's most concentrated exposure ($9.7B of the forward book). Add the sector-wide funding-cost reassessment (Google's $9B cash burn, CoreWeave debt concerns) and B. Riley's PT cut ($91 -> $64, still Buy), and the market is repricing the entire neocloud funding model, not just IREN. What has NOT changed: no new SEC filings since the FY26 10-K; the $4B contracted ARR, Horizon 1 acceptance, and the >$13B backlog all stand. The scenario framework is provisionally re-underwritten (Bear $22 / 30% · Base $60 / 50% · Bull $125 / 20%; probability-weighted $61.60, down from $77.45). Everything now funnels into TOMORROW's Q1 FY27 print (Nov 5, call 5pm ET; consensus ~$228M revenue / $(0.68) EPS; ±17% implied move): Horizons 2-4 delivery status, operating ARR, Texas timeline commentary, and the FY27 financing plan decide whether $21.71 is a value entry or a falling knife. Original FY26 analysis follows.\n\nThe FY2026 10-K (Aug 27) answered the make-or-break question the last two briefs posed — and the answer was split. Demand and execution: validated. Horizon 1 (50MW, GB300 NVL72) was delivered to and accepted by Microsoft, starting invoicing under the $9.7B contract; IREN earned NVIDIA Exemplar Cloud status; AI Cloud revenue went ~8x to $128.8M and crossed mining in Q4 ($70.5M, 51.4% of quarterly revenue); and the year-end 2026 ARR target ($4B) is now FULLY contracted. Cost and funding: sobering. FY26 GAAP net loss $(702.6)M ($(638.8)M non-cash mining impairments), $13.81B purchase commitments, FY27 capex guided $25-30B against ~$14B secured, and marginal debt repricing from 6.0% to 9.0% (Blue Owl $2.4B). The market sold the print -12.5% to $35.45, then bid it back to $44.68 (+7.27% Sep 4) as the financing and fully-contracted status sank in. Net: the scenario framework was re-underwritten post-10-K (Bear $28 / Base $67 / Bull $140; probability-weighted ~$77.5 vs $88.20 pre-10-K — the base haircut prices dilution and execution overhang, not demand failure). At $44.68, inside the $35-45 full-position zone at its upper edge, this remains a HOLD-and-accumulate-on-weakness setup per the Aug 28 review. The thesis now hangs on one number: recognized revenue vs the $4B contracted ARR, starting with Horizons 2-4 (Dec quarter) and the March-2027 print. BTC beta is being deliberately retired (mining zero by Dec 2026) — IREN is becoming a pure AI-infrastructure funding-and-execution story.",
+      "bullCase": "UPDATED (Dec 2026): conversion is visibly underway — Q1 AI Cloud revenue $200M at an 86% gross margin with lease revenue started, operating ARR doubled to ~$1B, backlog $20.3B (~2/3 investment-grade), pricing still RISING ($22M/IT-MW 5-yr with 90% GPU capex prepaid; $40M/IT-MW short-term; H100 at double prior pricing). If the >$4B ARR lands Jan-Feb 2027 and the March-2027 print shows recognized revenue converging, the market pays for the contracted book again; NVIDIA's $2.1B equity right and the 28.3% short float provide fuel from the $11.82 capitulation low. Realistic re-rate toward $60-85 as recognized revenue makes the backlog tangible. Original bull case follows.\n\nNVIDIA exercises the full $2.1B equity right (up to 600,000 GPUs); Horizons 2-4 deliver on schedule and the $4B ARR is operational by Dec 31, 2026; the March-2027 quarter shows recognized revenue converging on ARR; >$20M/MW pricing holds through the first hardware refresh; Badajoz and Bundey attract premium hyperscale tenants; mining impairments end (Dec 2026) and BTC beta disappears. Stock realistically re-rates toward $100-140 as recognized revenue makes the contracted book tangible and the ~24.6% short interest unwinds.",
+      "bearCase": "UPDATED (Dec 2026): the slip is confirmed and compounding — ARR misses Jan-Feb 2027; Microsoft's reported third-party neocloud insourcing turns into renegotiation; the $6B closes mostly in equity at $12-15 (shares toward ~470-500M); the OpenAI demand wobble spreads to foundation-model capex; the Texas ERCOT audit delays Sweetwater permits into 2028. Stock retests and breaks the $11.82 November low toward a $10 target — pricing a permanent de-rate of the funding model. Original bear case follows.\n\nUPDATED (Nov 2026): the bear case now leads with politics and the anchor customer. A Texas data-center moratorium or permitting freeze strands the 2GW Sweetwater expansion — the growth engine beyond Childress — while Microsoft's trimmed AI-spending outlook (~$170B) slows or renegotiates the $9.7B ramp. The FY27 $25-30B funding gap closes via dilutive ATM at a ~$20 share price and 9%+ debt; Horizons 2-4 slip past grace periods; the March-2027 print shows recognized revenue still tiny vs the $4B ARR; GPU economics fail the hardware-refresh test. Mirantis overhang (~$476M) and ~24.6% short interest compound the slide. Provisional bear target $22 — roughly where the stock already trades; the question is whether it overshoots lower on a bad print. Original bear case follows.\n\nThe $25-30B FY27 funding gap gets closed with heavy dilution (ATM into weakness) and 9%+ debt; Horizons 2-4 slip past grace periods (early calendar Q2 2027); the March-2027 print shows recognized revenue still tiny vs ARR; GPU economics fail the hardware-refresh test (3-yr economic life vs 4-6yr books) and contracted pricing compresses; Mirantis overhang (~$476M) and ~24.6% short interest compound the slide. Stock revisits the mid-$20s — the bear target ($28) implies roughly the June 30 book value less a funding-stress multiple.",
+      "keyVariables": [
+        "0. THE THREE EVENTS THAT DECIDE THE THESIS: (a) Jan 31, 2027 ARR milestone (may slip to end-Feb); (b) Q2 FY27 print (~March 2027) — recognized revenue vs the $4B ARR; (c) terms of the $6B uncommitted FY27 financing",
+        "1. Microsoft trajectory: reported third-party neocloud insourcing + tightened oversight vs the $9.7B anchor and ~48% of the $20.3B backlog — does the ramp hold after the Horizon 1 network reconfiguration?",
+        "2. Texas political regime: Governor-ordered ERCOT audit + process amendments (now filed risk factors) — procedural or material delay to Sweetwater 1-2?",
+        "3. AI demand tape post-OpenAI-revenue-stall: does foundation-model capex reaccelerate (Nvidia beat Dec 1) or crack further?",
+        "4. Dilution pace: ATM issuance (shares 406.9M at Sep 30 -> 424.4M now) vs the $6B need at $14.48",
+        "5. GPU depreciation economics: D&A $148M in Q1; DC assets on 20-yr lives; hardware-refresh test FY28+ — watch for schedule changes",
+        "6. NVIDIA's $2.1B equity right (up to 600,000 GPUs) — exercise would be the strongest external validation",
+        "7. Short interest 28.3% of float (115.2M shares) + Mirantis resale overhang (~$476M)",
+        "8. BTC at $42.5K (Dec 5) vs the $50K kill threshold — mining wind-down completes Dec 2026; zero BTC held",
+        "9. Whether the standing down-ladder GTCs ($33/$31/$29/$27) filled during the November descent — verify fills in TastyTrade"
+      ]
+    }
+  }
+}

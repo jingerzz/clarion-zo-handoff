@@ -1,0 +1,35 @@
+{
+  "screen_date": "2026-08-06",
+  "context": {
+    "regime_color": "orange",
+    "danger_state": false,
+    "rf_rate_pct": 3.89,
+    "hurdle_rate_pct": 9.89,
+    "universe": "AI context-store candidates (BOX, DBX)",
+    "notes": "yfinance summary fields for BOX are corrupted (negative margins despite GAAP profitability); metrics below computed TTM from quarterly statements. ROE/ROIC/D-E omitted for both: buyback-driven near-zero or negative book equity makes them non-informative. BOX TTM net income includes a ~$65M one-off in the Jan-2026 quarter."
+  },
+  "candidates": [
+    {
+      "ticker": "BOX",
+      "company": "Box Inc",
+      "sector": "Tech",
+      "pe": 49.3,
+      "pfcf": 13.4,
+      "op_margin": 0.086,
+      "profit_margin": 0.103,
+      "market_cap": 4379000000,
+      "price": 31.56
+    },
+    {
+      "ticker": "DBX",
+      "company": "Dropbox Inc",
+      "sector": "Tech",
+      "pe": 19.0,
+      "pfcf": 8.3,
+      "op_margin": 0.268,
+      "profit_margin": 0.187,
+      "market_cap": 8125000000,
+      "price": 34.83
+    }
+  ]
+}

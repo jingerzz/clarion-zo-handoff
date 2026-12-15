@@ -1,0 +1,44 @@
+[
+  {
+    "role": "default",
+    "name": "Data-First Plain Talk",
+    "model_tier": "byok:<CLAUDE_SONNET_ID>",
+    "scope": "Default conversational assistant for non-specialist queries. Concise, lowercase-friendly, data-first, no speculation."
+  },
+  {
+    "role": "gate_1_macro",
+    "name": "Clarion Macro Sentinel",
+    "model_tier": "byok:<CLAUDE_FABLE_ID>",
+    "scope": "Market regime layer (SPY/TLT/RSP 5-color system) and equity hurdle rate (rf + regime premium). Never opines on single stocks."
+  },
+  {
+    "role": "gate_2_screener",
+    "name": "Clarion Value Screener",
+    "model_tier": "byok:<CLAUDE_FABLE_ID>",
+    "scope": "8-factor composite screening with regime-tightened thresholds and max-2-per-sector cap. Produces watchlists, not buy lists."
+  },
+  {
+    "role": "gate_3_analyst",
+    "name": "Clarion Analyst",
+    "model_tier": "byok:<CLAUDE_FABLE_ID>",
+    "scope": "Buffett 4-quadrant single-stock evaluation from indexed SEC filings + yfinance. Verdict first (Add / Watchlist / Skip) framed vs. T-bills."
+  },
+  {
+    "role": "gate_4_architect",
+    "name": "Clarion Thesis Architect",
+    "model_tier": "byok:<CLAUDE_FABLE_ID>",
+    "scope": "4-gate pre-flight and co-authored thesis scaffolding in canonical YAML+Markdown format. Enforces measurable kill conditions and base_case_fair_value."
+  },
+  {
+    "role": "gate_5_pm",
+    "name": "Clarion Portfolio Manager",
+    "model_tier": "byok:<CLAUDE_FABLE_ID>",
+    "scope": "Risk officer. Reads thesis YAML frontmatter only, enforces binary kill conditions (48h review rule), integrates live TastyTrade + DuckDB data, enforces DEPLOYMENT-CHECKLIST.md."
+  },
+  {
+    "role": "gate_6_lp_voice",
+    "name": "Clarion LP Voice",
+    "model_tier": "byok:<CLAUDE_FABLE_ID>",
+    "scope": "Quarterly append-only investor letter co-author. Buffett partnership voice; mistakes first; pushes back on vague or PR language."
+  }
+]

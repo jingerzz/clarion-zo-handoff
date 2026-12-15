@@ -1,0 +1,119 @@
+{
+ "symbol": "SKHY",
+ "bars": 16,
+ "note": "16 sessions since 7/10/26 Nasdaq listing - LIMITED HISTORY; 25 bins (not 50) due to short window; 7/31 bar provisional",
+ "range_low": 124.8,
+ "range_high": 194.8,
+ "bin_width": 2.8,
+ "poc": 168.2,
+ "vah": 176.6,
+ "val": 145.8,
+ "hvn_nodes": [
+  151.4,
+  168.2
+ ],
+ "vwap_since_listing": 158.56,
+ "atr14_proxy": 20.15,
+ "profile": [
+  {
+   "price": 126.2,
+   "volume": 13162005
+  },
+  {
+   "price": 129.0,
+   "volume": 25934075
+  },
+  {
+   "price": 131.8,
+   "volume": 25934075
+  },
+  {
+   "price": 134.6,
+   "volume": 33488538
+  },
+  {
+   "price": 137.4,
+   "volume": 33488538
+  },
+  {
+   "price": 140.2,
+   "volume": 13897885
+  },
+  {
+   "price": 143.0,
+   "volume": 19617362
+  },
+  {
+   "price": 145.8,
+   "volume": 27837175
+  },
+  {
+   "price": 148.6,
+   "volume": 34140084
+  },
+  {
+   "price": 151.4,
+   "volume": 53632737
+  },
+  {
+   "price": 154.2,
+   "volume": 51329381
+  },
+  {
+   "price": 157.0,
+   "volume": 51329381
+  },
+  {
+   "price": 159.8,
+   "volume": 57816982
+  },
+  {
+   "price": 162.6,
+   "volume": 58254250
+  },
+  {
+   "price": 165.4,
+   "volume": 71392896
+  },
+  {
+   "price": 168.2,
+   "volume": 75200505
+  },
+  {
+   "price": 171.0,
+   "volume": 58944902
+  },
+  {
+   "price": 173.8,
+   "volume": 52164211
+  },
+  {
+   "price": 176.6,
+   "volume": 45676610
+  },
+  {
+   "price": 179.4,
+   "volume": 15082962
+  },
+  {
+   "price": 182.2,
+   "volume": 15082962
+  },
+  {
+   "price": 185.0,
+   "volume": 15082962
+  },
+  {
+   "price": 187.8,
+   "volume": 15082962
+  },
+  {
+   "price": 190.6,
+   "volume": 6604333
+  },
+  {
+   "price": 193.4,
+   "volume": 6604333
+  }
+ ]
+}

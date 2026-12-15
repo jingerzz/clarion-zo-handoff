@@ -1,0 +1,11 @@
+{
+ "note": "Partial session bar for 2026-07-30 (snapshot ~13:46 ET); daily CSVs end 2026-07-29. Source: Robinhood get_equity_fundamentals + get_equity_quotes, retrieved 2026-07-30 17:46 UTC.",
+ "bars": {
+  "SMH":  {"open":529.858,"high":544.61,"low":524.62,"last":538.24,"volume":9886751},
+  "NVDA": {"open":193.31,"high":197.25,"low":191.52,"last":193.75,"volume":76976258},
+  "ORCL": {"open":123.00,"high":128.34,"low":121.59,"last":126.75,"volume":25474384},
+  "AVGO": {"open":380.72,"high":388.29,"low":377.54,"last":386.15,"volume":11341185},
+  "AMD":  {"open":459.93,"high":498.20,"low":457.68,"last":487.99,"volume":23342005},
+  "ADBE": {"open":251.19,"high":255.30,"low":242.42,"last":247.77,"volume":4254180}
+ }
+}

@@ -1,0 +1,48 @@
+[data-zo-built-on-badge]{display:none !important}
+
+/* ---------------------------------------------------------------------------
+   Mobile layout guard — added 2026-08-20.
+   Thesis pages build their stat tiles and scenario cards with inline
+   `gridTemplateColumns: "repeat(6, 1fr)"` style objects and no breakpoint, so
+   on a phone the tiles ran off the right edge (VST measured 177px of
+   horizontal overflow at a 390px iPhone viewport; 11 of 12 pages sampled were
+   affected). An author stylesheet with !important outranks a non-important
+   inline style, so these rules can retrofit responsiveness without editing
+   every page.
+   Scoped to .thesis-root so well-behaved pages (welcome, glossary,
+   situational-awareness, sp500) are left alone.
+--------------------------------------------------------------------------- */
+@media (max-width: 640px) {
+  .thesis-root { overflow-x: hidden; }
+
+  /* Any repeat()-based multi-column grid drops to two columns...
+     Scoped to `repeat(` on purpose: an explicit track list like
+     "64px 1fr 56px" is a label/value row, and forcing it to 2 equal columns
+     scrambles the pairing (observed on the VST re-rating table, 2026-08-20).
+     Those layouts must be authored mobile-safe in the page itself. */
+  .thesis-root [style*="grid-template-columns: repeat("] {
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+  /* ...and grids that were already narrow go to a single column. These come
+     after the rule above deliberately: equal specificity, so source order wins. */
+  .thesis-root [style*="repeat(3, 1fr)"],
+  .thesis-root [style*="repeat(2, 1fr)"] {
+    grid-template-columns: 1fr !important;
+  }
+
+  /* Long tickers, accession numbers and URLs must not force the page wide. */
+  .thesis-root h1, .thesis-root h2, .thesis-root h3,
+  .thesis-root p, .thesis-root li, .thesis-root span, .thesis-root div {
+    overflow-wrap: break-word;
+    min-width: 0;
+  }
+
+  /* Wide data tables scroll inside their own box rather than the page.
+     .letter-table is the investor letter, which has no .thesis-root wrapper. */
+  .thesis-root table,
+  .letter-table {
+    display: block;
+    width: 100%;
+    overflow-x: auto;
+  }
+}

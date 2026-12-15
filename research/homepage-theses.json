@@ -1,0 +1,737 @@
+{
+  "$schema_version": 1,
+  "$updated": "2026-09-03",
+  "$notes": "Single source of truth for the cis.zo.space/ homepage thesis list. Served by /api/theses-list. Edited by Skills/clarion-thesis-write/scripts/register-thesis-on-homepage.py. Sort order is applied by the API (score desc).",
+  "color_palette": {
+    "accent": "#c9a84c",
+    "teal": "#00d4a0",
+    "blue": "#5b9bd5",
+    "orange": "#f0883e",
+    "green": "#6cb86c",
+    "amber": "#d4a526",
+    "red": "#FA4D56",
+    "yellow": "#d4a526"
+  },
+  "theses": [
+    {
+      "ticker": "ONON",
+      "name": "On Holding AG",
+      "action": "ADD",
+      "actionColor": "#6cb86c",
+      "price": "$27.80",
+      "score": 76,
+      "description": "Re-underwritten 2026-09-03 on constant-currency fundamentals after reported-growth and tariff kills fired on noise. cc growth +21.6%, record 65.4% GM, founders buying at the lows. Add ladder $25\u201328, hard 3% cap, no price stop.",
+      "tags": [
+        "Footwear",
+        "Re-underwritten",
+        "Founder Buying"
+      ],
+      "tagColor": "#c9a84c",
+      "route": "/onon"
+    },
+    {
+      "ticker": "ADBE",
+      "name": "Adobe",
+      "action": "ADD",
+      "actionColor": "#6cb86c",
+      "price": "$196.28",
+      "score": 76,
+      "description": "Dual CEO+CFO departures punished to 7x forward P/E. Q2 FY2026 beat: 13% rev growth, AI ARR tripled to >$500M, guidance raised. Asymmetric upside: CEO succession resolution.",
+      "tags": [
+        "Software",
+        "AI",
+        "SaaS"
+      ],
+      "tagColor": "#00d4a0",
+      "route": "/ADBE"
+    },
+    {
+      "ticker": "SYF",
+      "name": "Synchrony Financial",
+      "action": "HOLD",
+      "actionColor": "#6cb86c",
+      "price": "$76.71",
+      "score": 69,
+      "description": "Largest US private-label credit card issuer at 7.9x trailing earnings. The credit-normalization call is confirmed \u2014 net charge-offs 5.43% in Q2 FY26 and 4.7% in July, below management's own target range. But the returns come from a share count shrinking 11.9% a year, not from earnings growth: FY26 EPS is guided flat. HOLD, not ADD \u2014 price sits above the $75 add zone.",
+      "tags": [
+        "Financial Services",
+        "Credit Cards",
+        "Value",
+        "Buybacks"
+      ],
+      "tagColor": "#00d4a0",
+      "route": "/SYF"
+    },
+    {
+      "ticker": "JPM",
+      "name": "JPMorgan Chase & Co.",
+      "action": "ADD",
+      "actionColor": "#4B9CD3",
+      "price": "$320.81",
+      "score": 73,
+      "description": "The best bank franchise on earth, compounding at 16% ROE, available at 13.6x forward earnings. Fortress balance sheet, 21 years of Dimon leadership, 1.9% yield. BLUE regime value compounder.",
+      "tags": [
+        "Financial Services",
+        "Banking",
+        "Compounder",
+        "Jamie Dimon"
+      ],
+      "tagColor": "#4B9CD3",
+      "route": "/JPM"
+    },
+    {
+      "ticker": "BBY",
+      "name": "Best Buy Co., Inc.",
+      "action": "ADD",
+      "actionColor": "#c9a84c",
+      "price": "$55.37",
+      "score": 72,
+      "description": "America's AI PC showroom at 7.9x fwd. $2.3B/yr capital return on $11.7B MC = ~20% total shareholder yield. Computing 47% of rev +5.7% FY2026. AI-led CEO transition Oct 2026. Goldman downgrade created 52w low entry. 6.7% yield pays you to wait.",
+      "tags": [
+        "Specialty Retail",
+        "AI PC Cycle",
+        "6.7% Yield"
+      ],
+      "tagColor": "#c9a84c",
+      "route": "/bby"
+    },
+    {
+      "ticker": "SOXX",
+      "name": "iShares Semiconductor ETF",
+      "action": "SHORT",
+      "actionColor": "#f0883e",
+      "price": "$508.52",
+      "score": 72,
+      "description": "Short 30-stock semiconductor basket at cyclical peak. Top 4 holdings avg 86x trailing P/E. Memory cycle in late euphoria. Entry $531, target $380.",
+      "tags": [
+        "Short",
+        "Semiconductors",
+        "Peak Cycle",
+        "1.7:1 R/R"
+      ],
+      "tagColor": "#f0883e",
+      "route": "/soxx"
+    },
+    {
+      "ticker": "TTD",
+      "name": "The Trade Desk",
+      "action": "HOLD (OVERRIDE)",
+      "actionColor": "#d4a526",
+      "price": "$14.72",
+      "score": 70,
+      "description": "EXIT recommendation (2026-08-06 thesis break) overridden 2026-09-14: betting midterms ad spend helps revenue recover, plus green shoots in newly signed strategic partnerships with strong segment growth. Kill condition 1 stays ARMED 1/2 - the Q3 print (~Nov 2026) is the binary decision gate. Re-underwrite candidate at TTD-V2.",
+      "tags": [
+        "AdTech",
+        "Programmatic",
+        "CTV",
+        "Value"
+      ],
+      "tagColor": "#c9a84c",
+      "route": "/ttd"
+    },
+    {
+      "ticker": "TTD-V2",
+      "name": "The Trade Desk (Re-Underwrite)",
+      "action": "WATCHLIST",
+      "actionColor": "#d4a526",
+      "price": "$12.74",
+      "score": 62,
+      "description": "Value re-underwrite of the broken growth thesis. Path A/B/C valuation ($8 / $12.50 / $18.75): at ~$12.74 the market prices stabilization fully. Watchlist with two pre-registered entry gates - evidence at the Q3 print (~Nov) or price $8.50-9.00 - plus six leading tripwires. Scaffolded 2026-08-07.",
+      "tags": [
+        "AdTech",
+        "Value",
+        "Special Situation"
+      ],
+      "tagColor": "#d4a526",
+      "route": "/ttd-v2"
+    },
+    {
+      "ticker": "UBER",
+      "name": "Uber Technologies, Inc.",
+      "action": "ADD",
+      "actionColor": "#6cb86c",
+      "price": "$70.71",
+      "score": 70.0,
+      "description": "Quality platform business at a value price: 17.5x P/E for a 35% ROE, 18% revenue grower generating $9.76B of free cash flow in FY2025. A $20B repurchase authorization sits on top of the earlier $7B program. Deep research target for long-term 10x potential.",
+      "tags": [
+        "Platform",
+        "Mobility",
+        "Delivery"
+      ],
+      "tagColor": "#6cb86c",
+      "route": "/UBER"
+    },
+    {
+      "ticker": "DECK",
+      "name": "Deckers Outdoor",
+      "action": "HOLD",
+      "actionColor": "#d4a526",
+      "price": "$88.56",
+      "score": 69,
+      "description": "UGG + HOKA at 12.0x FY27 guided EPS (10.9x ex-net-cash), 42.6% ROE, no debt. Q1 FY27: HOKA growth halved to +7.7%, but segment operating income was flat and the TTM HOKA/UGG crossover ratio still advanced to 95.9%. Kill condition 1 rewritten 2026-08-20 to test that ratio instead of a raw growth rate. Buyback authorization = 39% of market cap.",
+      "tags": [
+        "Footwear",
+        "Value",
+        "Crossover Tracking"
+      ],
+      "tagColor": "#c9a84c",
+      "route": "/deck"
+    },
+    {
+      "ticker": "DRAM",
+      "name": "Roundhill Memory ETF",
+      "action": "SHORT",
+      "actionColor": "#f0883e",
+      "price": "$51.10",
+      "score": 68,
+      "description": "Short memory ETF launched into a parabola. IPO at $25, hit $107 in 6 weeks. DRAM prices +58% QoQ. 75% Korean holdings (coverage gap). Small size: 2 shares.",
+      "tags": [
+        "Short",
+        "Memory Cycle",
+        "Euphoria Signal",
+        "2.7:1 R/R"
+      ],
+      "tagColor": "#f0883e",
+      "route": "/dram"
+    },
+    {
+      "ticker": "LULU",
+      "name": "Lululemon Athletica Inc.",
+      "action": "WATCHLIST",
+      "actionColor": "#c9a84c",
+      "price": "$114.23",
+      "score": 68,
+      "description": "Fallen premium athleisure brand at 9.4x P/E. Op margin compressed from 22% to 11% on tariffs and de minimis repeal. 32% ROE, essentially debt-free, aggressive buyback. Waiting for margin stabilization confirmation before adding.",
+      "tags": [
+        "Athleisure",
+        "Global Brand",
+        "Turnaround"
+      ],
+      "tagColor": "#c9a84c",
+      "route": "/LULU"
+    },
+    {
+      "ticker": "BABA",
+      "name": "Alibaba Group Holding Limited",
+      "action": "HOLD",
+      "actionColor": "#6cb86c",
+      "price": "$112.07",
+      "score": 66,
+      "description": "China AI infrastructure bet: deliberate investment cycle has crushed near-term earnings, but AI cloud revenue growing triple-digits for 11 straight quarters. Wait for pullback below 05 to enter.",
+      "tags": [
+        "AI",
+        "Cloud",
+        "China",
+        "E-Commerce"
+      ],
+      "tagColor": "#f0883e",
+      "route": "/BABA"
+    },
+    {
+      "ticker": "IREN",
+      "name": "IREN Limited",
+      "action": "HOLD",
+      "actionColor": "#d4a526",
+      "price": "$44.68",
+      "score": 75,
+      "description": "FY26 10-K (8/27) + Sep 4 close $44.68: FY revenue $707M, AI Cloud $128.8M (~8x); Q4 AI Cloud $70.5M overtook mining; Horizon 1 accepted by Microsoft (NVIDIA Exemplar Cloud); $4B contracted ARR; Blue Owl-led $2.4B GPU financing (8/28); total debt $7.71B principal; $13.8B committed capex vs FY27 $25-30B plan. HOLD - health 75; GTC add-ladder $33/$31/$29/$27 stands.",
+      "tags": [
+        "AI Infrastructure",
+        "Data Centers",
+        "NVIDIA Contract"
+      ],
+      "tagColor": "#00d4a0",
+      "route": "/iren"
+    },
+    {
+      "ticker": "IBM",
+      "name": "IBM",
+      "action": "CLOSED",
+      "actionColor": "#42BE65",
+      "price": "$245.30",
+      "score": 62,
+      "description": "CLOSED 2026-09-15 at $245.30, realized +22.3% (cost $200.57, opened May 2026). $340 base case retired after the July guidance cut (FY26 cc growth to 4-5%, IBM Z -42%); exit at re-underwritten fair value ($237-263 on consensus EPS $13.16 x 18-20x). Governance thesis moves to watchlist.",
+      "tags": [
+        "Closed +22.3%",
+        "Valuation Exit",
+        "Watchlist Candidate"
+      ],
+      "tagColor": "#42BE65",
+      "route": "/ibm"
+    },
+    {
+      "ticker": "FSLR",
+      "name": "First Solar",
+      "action": "WATCHLIST",
+      "actionColor": "#d4a526",
+      "price": "$233.37",
+      "score": 60,
+      "description": "The rare solar manufacturer with a genuine moat \u2014 CdTe thin-film at 33% operating margins. 9.7x forward P/E, $1.15B FCF, 5.9% D/E. Waiting for pullback into add zone.",
+      "tags": [
+        "Solar",
+        "CdTe Moat",
+        "Value Adjacent"
+      ],
+      "tagColor": "#d4a526",
+      "route": "/fslr"
+    },
+    {
+      "ticker": "TLT",
+      "name": "iShares 20+ Year Treasury Bond ETF",
+      "action": "EDUCATED YOLO",
+      "actionColor": "#6cb86c",
+      "price": "$83.83",
+      "score": 60.0,
+      "description": "Held (1 share, entered 2026-07-16). Long duration bet at 30Y yield of 5.12% (multi-year highs). AI is structurally deflationary -- rates revert. YOLO bucket 1-2% with hard stop at $77. Base case $93 (+11%), bull $110 (+31%).",
+      "tags": [
+        "Macro",
+        "Duration",
+        "Contrarian"
+      ],
+      "tagColor": "#00d4a0",
+      "route": "/TLT"
+    },
+    {
+      "ticker": "TEAM",
+      "name": "Atlassian Corporation",
+      "action": "WATCHLIST",
+      "actionColor": "#d4a526",
+      "price": "$101.44",
+      "score": 58,
+      "description": "Atlassian owns developer team collaboration with Jira and Confluence. 300K+ customers, 32% revenue growth, 85% gross margins. Watchlisted at $101 \u2014 waiting for SBC moderation and a price that clears our regime-adjusted hurdle with real margin of safety.",
+      "tags": [
+        "SaaS",
+        "DevTools",
+        "Collaboration"
+      ],
+      "tagColor": "#4c9aff",
+      "route": "/TEAM"
+    },
+    {
+      "ticker": "GOOGL",
+      "name": "Alphabet Inc.",
+      "action": "DRAFT",
+      "actionColor": "#5b9bd5",
+      "price": "$360.72",
+      "score": 57,
+      "description": "Seven AI bets in one fortress balance sheet \u2014 antitrust overhang = entry discount. $84.75B equity raise (first in 20+ yrs, incl. Berkshire) to fund AI capex; pulled back into add zone.",
+      "tags": [
+        "Seven AI Layers",
+        "Google Cloud",
+        "Gemini",
+        "AI Capex Raise"
+      ],
+      "tagColor": "#c9a84c",
+      "route": "/googl"
+    },
+    {
+      "ticker": "NVDA",
+      "name": "NVIDIA Corporation",
+      "action": "HOLD",
+      "actionColor": "#c9a84c",
+      "price": "$224.41",
+      "score": 68,
+      "description": "Rebuilt FV $254 ($261 weighted) after FQ2-27 (+106% YoY, 75% GM, $108B guide); 12% under base FV but 2% above the $220 add zone; financed-demand kill condition on WATCH.",
+      "tags": [
+        "AI Infrastructure",
+        "CUDA Moat",
+        "Financed Demand"
+      ],
+      "tagColor": "#6cb86c",
+      "route": "/nvda"
+    },
+    {
+      "ticker": "HOOD",
+      "name": "Robinhood Markets, Inc.",
+      "action": "EDUCATED YOLO",
+      "actionColor": "#6cb86c",
+      "price": "$76.75",
+      "score": 55,
+      "description": "America's Gen Z brokerage at 30x forward. 4.2M Gold subs +58%, $322B AuC +67%. $1B buyback. Not a value stock \u2014 bet on growth compounding through valuation. 1 share at $76.94.",
+      "tags": [
+        "Fintech",
+        "Gen Z Wealth",
+        "YOLO"
+      ],
+      "tagColor": "#6cb86c",
+      "route": "/hood"
+    },
+    {
+      "ticker": "SNOW",
+      "name": "Snowflake Inc.",
+      "action": "WATCHLIST",
+      "actionColor": "#d4a526",
+      "price": "$165.54",
+      "score": 55.0,
+      "description": "Best multi-cloud data platform on the planet \u2014 $9.8B RPO, 67% gross margin, 29% growth. 68x forward P/E demands proof first. Add zone $120-130.",
+      "tags": [
+        "Data Cloud",
+        "AI Platform",
+        "Premium SaaS"
+      ],
+      "tagColor": "#00d4a0",
+      "route": "/SNOW"
+    },
+    {
+      "ticker": "META",
+      "name": "Meta Platforms",
+      "action": "DRAFT",
+      "actionColor": "#5b9bd5",
+      "price": "$603.00",
+      "score": 54.6,
+      "description": "Cheapest large-cap AI at 22x trailing \u2014 ad moat + capex cycle peak = re-rate. Operating cash flow compounded at 28% CAGR: $71B\u2192$116B over 3 years.",
+      "tags": [
+        "AI Advertising",
+        "Llama Ecosystem",
+        "Capex Peak Play"
+      ],
+      "tagColor": "#5b9bd5",
+      "route": "/meta"
+    },
+    {
+      "ticker": "MSFT",
+      "name": "Microsoft Corporation",
+      "action": "DRAFT",
+      "actionColor": "#00d4a0",
+      "price": "$407.77",
+      "score": 54.2,
+      "description": "AI monetization already happening at scale \u2014 Copilot x Azure = durable earnings compounder. 46.3% operating margin is best-in-class capital efficiency.",
+      "tags": [
+        "Copilot",
+        "Azure AI",
+        "Enterprise Moat"
+      ],
+      "tagColor": "#00d4a0",
+      "route": "/msft"
+    },
+    {
+      "ticker": "PWR",
+      "name": "Quanta Services",
+      "action": "WATCHLIST",
+      "actionColor": "#f0883e",
+      "price": "$769.99",
+      "score": 53,
+      "description": "The indispensable infrastructure contractor for electrification and data center buildout. $2.38B operating cash flow, 26% revenue growth, but 105x trailing P/E demands patience.",
+      "tags": [
+        "Grid Modernization",
+        "Data Centers",
+        "Inflection Play"
+      ],
+      "tagColor": "#00d4a0",
+      "route": "/pwr"
+    },
+    {
+      "ticker": "PG",
+      "name": "The Procter & Gamble Company",
+      "action": "WATCHLIST",
+      "actionColor": "#d4a526",
+      "price": "$143.40",
+      "score": 52.0,
+      "description": "Branded consumer compounder near fair value ($140). FCF productivity dropped 105% to 87% in FY25 -- needs diagnosis. Patient buyer waits at $130 or until FCF question is resolved.",
+      "tags": [
+        "Consumer Staples",
+        "Compounder",
+        "FCF Watch"
+      ],
+      "tagColor": "#5b9bd5",
+      "route": "/PG"
+    },
+    {
+      "ticker": "KO",
+      "name": "Coca-Cola",
+      "action": "WATCHLIST",
+      "actionColor": "#d4a526",
+      "price": "$71.00",
+      "score": 50.0,
+      "description": "Global beverage franchise trading above fair value (2 base case). Patient buyer \u2014 waiting for pullback to entry zone.",
+      "tags": [
+        "Consumer Staples",
+        "Beverages",
+        "Dividend"
+      ],
+      "tagColor": "#00d4a0",
+      "route": "/KO"
+    },
+    {
+      "ticker": "FFIV",
+      "name": "F5 Networks",
+      "action": "DRAFT",
+      "actionColor": "#f0883e",
+      "price": "$354.98",
+      "score": 43,
+      "description": "The invisible AI inference rails. $7.4B buyback (37% of market cap) is the floor \u2014 AI inference demand for on-prem load balancing is the ceiling.",
+      "tags": [
+        "AI Inference",
+        "ADC Moat",
+        "Buyback Yield",
+        "Hidden Gem"
+      ],
+      "tagColor": "#f0883e",
+      "route": "/ffiv"
+    },
+    {
+      "ticker": "CGEH",
+      "name": "Capstone Energy+, Inc.",
+      "action": "WATCHLIST",
+      "actionColor": "#d4a526",
+      "price": "$9.90",
+      "score": 42.0,
+      "description": "Execution is real, but the multiple is ahead of the fundamentals: 82.5x forward P/E, 34.3x EV/EBITDA, 432% debt-to-equity. Watchlist until margins and leverage improve.",
+      "tags": [
+        "Execution",
+        "High Multiple",
+        "Balance Sheet Risk"
+      ],
+      "tagColor": "#d4a526",
+      "route": "/CGEH"
+    },
+    {
+      "ticker": "LGN",
+      "name": "Legence Corp.",
+      "action": "SKIP",
+      "actionColor": "#FA4D56",
+      "price": "$84.30",
+      "score": 38,
+      "description": "Unprofitable building engineering roll-up with negative EPS and 124% D/E. 48.7x forward P/E for a business the company itself says has no competitive advantage. Skip until profitability proven.",
+      "tags": [
+        "Roll-Up Risk",
+        "No Moat",
+        "Negative EPS"
+      ],
+      "tagColor": "#FA4D56",
+      "route": "/lgn"
+    },
+    {
+      "ticker": "CRM",
+      "name": "Salesforce, Inc.",
+      "action": "CLOSED",
+      "actionColor": "#8d8d8d",
+      "price": "$259.07",
+      "score": 38.0,
+      "description": "Position closed 2026-09-14 at $259.07 for a realized +72.7% gain (cost $150.03, opened as active 2026-07-16). Exit was discipline at written levels: price cleared the entire $230-250 trim zone and sat 18% above the $220 base fair value. Re-entry requires a fresh analyst pass.",
+      "tags": [
+        "SaaS",
+        "Agentforce",
+        "Realized +72.7%"
+      ],
+      "tagColor": "#42be65",
+      "route": "/CRM"
+    },
+    {
+      "ticker": "MTZ",
+      "name": "MasTec",
+      "action": "SKIP",
+      "actionColor": "#FA4D56",
+      "price": "$414.90",
+      "score": 35,
+      "description": "Grid buildout contractor with $15.3B revenue but just $12.6M FCF \u2014 a 0.08% FCF margin. 73x trailing P/E for 3.7% operating margins. Secular tailwind, brutal economics.",
+      "tags": [
+        "Infrastructure",
+        "Grid Buildout",
+        "Razor Margins"
+      ],
+      "tagColor": "#FA4D56",
+      "route": "/mtz"
+    },
+    {
+      "ticker": "ARM",
+      "name": "Arm Holdings plc",
+      "action": "SKIP",
+      "actionColor": "#FA4D56",
+      "price": "$314.29",
+      "score": 24.0,
+      "description": "ARM has a real licensing moat, but the stock is priced for near-perfect execution. In an ORANGE regime, the upside does not justify the valuation risk.",
+      "tags": [
+        "Semis",
+        "Licensing",
+        "Skip"
+      ],
+      "tagColor": "#FA4D56",
+      "route": "/ARM"
+    },
+    {
+      "ticker": "BE",
+      "name": "Bloom Energy",
+      "action": "SHORT",
+      "actionColor": "#f0883e",
+      "price": "$202.48",
+      "score": 56,
+      "description": "Short $65.5B of market cap on revenue partly bought with stock. $311M of equity paid to a customer's customer; ~50% of Q1 revenue sold to co-owned Brookfield JVs; contract assets +78% in six months. Even the bull-case DCF is $173 \u2014 15% below spot. Entry $240-280 or a close below $186. Target $129.",
+      "tags": [
+        "Short",
+        "AI Power",
+        "Revenue Quality",
+        "Bull Case -15%"
+      ],
+      "tagColor": "#f0883e",
+      "route": "/be"
+    },
+    {
+      "ticker": "NFLX",
+      "name": "Netflix, Inc.",
+      "action": "ADD",
+      "actionColor": "#6cb86c",
+      "price": "$73.81",
+      "score": 65,
+      "description": "Cash-flow compounder at a fair price: $45.2B revenue, 29.5% margins expanding to 32% TTM, $9.5B FCF, $9.1B buybacks. Down 16% YTD post-Warner Bros. bid failure, at 29.2x FY2025 EPS. Positive expected value (+24%). Start 30-40%, wait for Q2 earnings before adding.",
+      "tags": [
+        "Streaming",
+        "Content Flywheel",
+        "Post-WBD Drawdown"
+      ],
+      "tagColor": "#c9a84c",
+      "route": "/NFLX"
+    },
+    {
+      "ticker": "JD",
+      "name": "JD.com, Inc.",
+      "action": "HOLD",
+      "actionColor": "#d4a526",
+      "price": "$26.49",
+      "score": 68,
+      "description": "China's self-operated (1P) retail + owned-logistics champion at ~6.2x forward. ~$14.7B net cash, 3.8% dividend, $5.0B buyback. 2025 EPS depressed by a discretionary food-delivery subsidy war set to normalize. Margin-of-safety leg of the China basket (held with BABA; KWEB is the diversified wrapper). Base FV $34 (+28%).",
+      "tags": [
+        "China",
+        "1P Retail",
+        "Logistics Moat",
+        "Value"
+      ],
+      "tagColor": "#00d4a0",
+      "route": "/JD"
+    },
+    {
+      "ticker": "COIN",
+      "name": "Coinbase Global, Inc.",
+      "action": "HOLD",
+      "actionColor": "#d4a526",
+      "price": "$163.51",
+      "score": 59,
+      "description": "Two companies on one ticker: dominant US regulated crypto exchange today, settlement rail for agentic commerce (USDC, Base, x402) tomorrow. 62x trailing / 34x forward -- no margin of safety, base FV $175 barely above spot. Educated YOLO conviction starter, sized deliberately small (~1.6%).",
+      "tags": [
+        "Crypto Exchange",
+        "Stablecoins",
+        "Agentic Payments",
+        "YOLO"
+      ],
+      "tagColor": "#c9a84c",
+      "route": "/COIN"
+    },
+    {
+      "ticker": "TCEHY",
+      "name": "Tencent Holdings Ltd.",
+      "action": "WATCHLIST",
+      "actionColor": "#c9a84c",
+      "price": "$58.92",
+      "score": 74,
+      "description": "KWEB's #1 holding (~10.5%), now underwritten. A 1.418B-MAU super-app \u2014 games, ads, fintech, cloud \u2014 at 11.6x forward for a mid-teens grower with 37% non-IFRS op margin, 20.5% ROE, and a ~$144B investment portfolio + HK$80B/yr buyback. Strip the investments and the core trades ~10-11x. Quality-at-a-discount leg of the China basket; base FV $79 (+34%). Evidence is HKEX, not SEC. No direct position \u2014 direct-vs-KWEB expression teed up.",
+      "tags": [
+        "China",
+        "WeChat Super-App",
+        "Largest KWEB Holding",
+        "Quality at Discount"
+      ],
+      "tagColor": "#5b9bd5",
+      "route": "/TCEHY"
+    },
+    {
+      "ticker": "PLTR",
+      "name": "Palantir Technologies",
+      "action": "SHORT",
+      "actionColor": "#f0883e",
+      "price": "$173.31",
+      "score": 59,
+      "description": "Valuation short, live: 1 sh short @ $184.86 (8/27), +6.2%. 72x TTM P/S, 13 months past the multiple peak (135x). Cohort base rates: post-peak median -51% over 12m regardless of execution. RPO seq growth down to +9%. HOLD through Nov print - target $105, stop $210 hard.",
+      "tags": [
+        "Short",
+        "AI Software",
+        "Multiple Compression",
+        "Live +6.2%"
+      ],
+      "tagColor": "#f0883e",
+      "route": "/pltr"
+    },
+    {
+      "ticker": "VST",
+      "name": "Vistra Corp.",
+      "action": "WATCHLIST",
+      "actionColor": "#d4a526",
+      "price": "$138.94",
+      "score": 63,
+      "description": "Cash flows rose 26% while the stock fell 36% \u2014 a de-rating, not a break, and the filings prove it. Cheapest IPP at 9.6x forward EV/EBITDA with 3,809 MW of nuclear under 20-year AWS and Meta PPAs. A new PPA would re-rate through the multiple, not 2027 EBITDA \u2014 one turn is worth 16% of the price \u2014 but the AWS announcement in Sept 2025 did not re-rate it, so disclosed economics are the variable. Probability-weighted $155.08 (+11.6% over two years) still fails the 9.70% hurdle. Add zone $128.",
+      "tags": [
+        "Independent Power",
+        "AI Power",
+        "Contracted Nuclear",
+        "De-Rating"
+      ],
+      "tagColor": "#f0883e",
+      "route": "/vst"
+    },
+    {
+      "ticker": "MCD",
+      "name": "McDonald's Corporation",
+      "action": "ADD",
+      "actionColor": "#6cb86c",
+      "price": "$261.41",
+      "score": 66,
+      "description": "Widest moat in food service: 95%-franchised royalty stream on $139B Systemwide sales, at the bottom of its decade valuation band near a 52-week low. Starter size -- US traffic is the tripwire.",
+      "tags": [
+        "QSR",
+        "Dividend King",
+        "Value"
+      ],
+      "tagColor": "#FFC72C",
+      "route": "/mcd"
+    },
+    {
+      "ticker": "CVNA",
+      "name": "Carvana Co.",
+      "action": "SHORT",
+      "actionColor": "#f0883e",
+      "price": "$74.16",
+      "score": 19,
+      "description": "Related-party short: 69.2% of FY2025 adjusted EBITDA comes from gain-on-loan-sales plus DriveTime income, three unnamed loan purchasers took $4.2B of volume, and 'record' net income sits on a $890M pre-tax loss cured by a one-time $2.785B tax release. Short 1 share @ $74.79, base target $38, stop $98.",
+      "tags": [
+        "Short",
+        "Related parties",
+        "Value bucket: short",
+        "Earnings quality"
+      ],
+      "tagColor": "#f0883e",
+      "route": "/cvna"
+    },
+    {
+      "ticker": "AVGO",
+      "name": "Broadcom Inc.",
+      "action": "WATCHLIST",
+      "actionColor": "#d4a526",
+      "price": "$339.51",
+      "score": 58,
+      "description": "The custom-silicon tollbooth on hyperscaler AI capex - Q3 FY26 AI revenue $16.7B (+221%), 46% FCF margin on 1.7% capex. Kill condition #1 TRIGGERED 2026-09-15: the Q3 FY26 10-Q puts the XPV financing structure in a filing ($29B lease Backstop + up-to-$42B convertible note facility to an XPU customer) - under review. Underlying software growth ~8-9% ex-accounting. Add zone $310.",
+      "tags": [
+        "AI Semis",
+        "Custom Silicon",
+        "Kill #1 Triggered"
+      ],
+      "tagColor": "#e63946",
+      "route": "/AVGO"
+    },
+    {
+      "ticker": "DBX",
+      "name": "Dropbox",
+      "action": "WATCHLIST",
+      "actionColor": "#d4a526",
+      "price": "$35.05",
+      "score": 47,
+      "description": "Shrinking-share-count machine whose business just stopped shrinking: 47% of shares retired since 2020, paying users up three straight quarters, ~$720M/yr owner FCF, $1.4B buyback authorization. At $35 the market has paid for stabilization - owner-FCF yield 9.4% vs 9.85% ORANGE hurdle. Add zone $30, full $27, evidence gate up to $32. Bear/Base/Bull $22/$38/$50. Scaffolded 2026-09-11.",
+      "tags": [
+        "Software",
+        "Value",
+        "Cannibal"
+      ],
+      "tagColor": "#d4a526",
+      "route": "/dbx"
+    }
+  ],
+  "count": 42
+}

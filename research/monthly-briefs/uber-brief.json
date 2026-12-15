@@ -1,0 +1,121 @@
+{
+  "generated_at": "2026-05-27T17:55:00Z",
+  "period": "Q1 FY2026 (Quarter Ended March 2026)",
+  "gross_bookings": "Q1 2026: $53.7B (+19% YoY), above $52.0-53.5B guidance range. FY2025: ~$160B (+19% YoY)",
+  "mobility_gb": "Q1 2026: $26.4B (+25% YoY). Uber One now >35% of US Mobility gross bookings — membership is building a switching-cost layer",
+  "delivery_gb": "Q1 2026: $26.0B (+28% YoY). Delivery revenue grew 34% to $5.07B — the fastest-growing segment",
+  "revenue": "Q1 2026: $13.2B (+14% YoY), missed $13.29B consensus. FY2025: $53.7B (+18% YoY)",
+  "net_income": "Q1 2026: GAAP EPS $0.13 (included $1.5B equity investment revaluation hit). Non-GAAP EPS $0.72 (+44% YoY). FY2025: $8.5B net income",
+  "op_margin": "14.6% operating margin (FY2025). Q2 2026 guidance implies continued margin expansion",
+  "roe": "35.3% ROE — high-quality returns on a capital-light platform model",
+  "fcf": "$6.5B free cash flow (FY2025). Fully funds the $7B buyback program from operations",
+  "uber_one": "Now >35% of US Mobility gross bookings. Cross-platform membership (mobility + delivery) creates a switching-cost advantage vs single-mode competitors",
+  "advertising": "Third high-margin revenue stream alongside mobility and delivery. Growing as a % of revenue as the platform scales",
+  "buyback": "$7.0B share repurchase authorization (Feb 2024, expanded Jul 2025). $1.5B ASR executed Jan 2025. At $70/share, every dollar of buyback retires ~14M shares",
+  "q2_guidance": "Gross Bookings: $56.25-57.75B (above consensus). Non-GAAP EPS: $0.78-0.82 (+31-38% YoY)",
+  "key_metrics_narrative": "Q1 2026 was a 'revenue miss, bookings blowout' quarter. Revenue of $13.2B narrowly missed estimates (+14% YoY is still strong), but Gross Bookings crushed expectations at $53.7B (+19% YoY) and Q2 guidance of ~$57B signals accelerating demand. The $1.5B net income hit from equity investment revaluation is non-cash accounting noise — the operational engine (non-GAAP EPS +44%, 35% ROE, $6.5B FCF) is firing on all cylinders. The stock at $70.57 (17.5x trailing, near 52-week lows) is pricing in a mature utility when the business is a growing network-effect platform.",
+  "key_Risks": [
+    "Driver classification: Existential risk if drivers are reclassified as employees in the US, UK, or EU without a fare-surcharge offset. Prop 22 in California showed a viable compromise path (independent contractor + benefits), but this remains the #1 structural risk",
+    "HMRC VAT assessment: £1.4B ($1.8B) assessed for UK VAT covering March 2022-September 2024. Manageable (~1.2% of market cap, covered by $6.5B annual FCF) but represents regulatory friction in a key market",
+    "Autonomous vehicle disruption: Waymo, Tesla Robotaxi, and others could cut Uber out of the value chain if they go direct-to-consumer. Uber's AV partnership strategy (partnering with any AV provider) is the right hedge but not a guarantee",
+    "Gross Bookings growth deceleration: Below 10% for two consecutive quarters is a kill condition. Q1 2026 at +19% is healthy; watch for any deceleration",
+    "Competition: Lyft in mobility, DoorDash in delivery. Both are well-funded and aggressive. Uber's network effects are real but not insurmountable"
+  ],
+  "recent_filings": [
+    {"date": "2026-05-19", "form": "Form 4", "description": "Insider transaction — officer/director filing"},
+    {"date": "2026-05-13", "form": "Form 4", "description": "Insider transaction — officer/director filing"},
+    {"date": "2026-05-11", "form": "8-K", "description": "Material event or corporate change"},
+    {"date": "2026-05-08", "form": "8-K", "description": "Material event or corporate change (post-Q1 earnings)"},
+    {"date": "2026-05-06", "form": "8-K", "description": "Q1 2026 earnings release (revenue $13.2B, GB $53.7B, Q2 guide $56.25-57.75B)"},
+    {"date": "2026-04-30", "form": "10-Q", "description": "Q1 2026 quarterly report (period ended March 31, 2026)"}
+  ],
+  "news": [
+    "Uber Q1 2026 earnings: revenue $13.2B (+14%), missed $13.29B consensus; Gross Bookings $53.7B beat; stock jumped on Q2 guidance of ~$57B (May 6)",
+    "UBS upgrades Uber, citing platform strength and robotaxi partnership optionality (late May 2026)",
+    "Stifel raises target to $102 from $94, maintains Buy on strong bookings momentum (May 2026)",
+    "Needham analyst Bernie McTernan reaffirms Buy, $109 price target post-Q1 print (May 7, 2026)",
+    "Uber expands in Australia and new markets, driving Q2 bookings forecast above $57B (May 2026)",
+    "Uber stock -4.5% YTD despite strong Q1; trading 20.9% below 52-week high of $101.99 (May 2026)"
+  ],
+  "management_highlights": "CEO Dara Khosrowshahi has executed a remarkable turnaround from the cash-burning startup era. Uber is now a profitable, free-cash-flow-generating platform with 35% ROE and an aggressive buyback ($7B authorized, $1.5B ASR executed). The strategy is disciplined: (1) grow the core mobility+delivery platform, (2) layer on high-margin revenue streams (Uber One membership, advertising), (3) partner with any AV provider rather than build proprietary autonomy, (4) return excess capital to shareholders. The Q2 guidance ($56.25-57.75B GB, non-GAAP EPS $0.78-0.82) signals confidence in the demand trajectory. Dara's Expedia turnaround track record and demonstrated capital allocation discipline are significant positives.",
+  "analyst_Notes": "Uber is broadly loved by sell-side analysts. 97 analysts cover the stock with a consensus Buy and median target of $105.04 — 49% upside from $70.57. Post-Q1: Stifel raised to $102, Needham maintained $109. UBS upgraded in late May. The bull case is that the market is pricing a mature utility and Uber is actually a growth compounder: 18% revenue growth, 35% ROE, $6.5B FCF, and an aggressive buyback at 52-week lows. The bear case revolves around driver classification risk and AV disruption. Monthly tracking items: (1) Gross Bookings growth rate (target: 15%+), (2) mobility vs delivery GB split (delivery growing faster at 28% vs mobility 25%), (3) Uber One membership penetration, (4) buyback pace, (5) AV partnership announcements, (6) insider selling patterns from the regular Form 4 filings.",
+  "valuation": {
+    "currentPrice": 70.57,
+    "marketCap": "$143.7B",
+    "enterpriseValue": "$149.6B (net debt ~$5.9B)",
+    "trailingPE": "17.5x",
+    "forwardPE": "16.3x",
+    "ntmRevenue": "$57-60B (consensus, based on ~14-15% growth from FY2025 $53.7B)",
+    "evNtmRev": "~2.5x NTM revenue",
+    "probWeightedPT": 122.0,
+    "scenarios": [
+      {
+        "label": "Bear",
+        "priceTarget": 84.0,
+        "probability": 20,
+        "methodology": "14x on $6.00 EPS (10% earnings growth, driver reclassification fear spike compresses multiple)",
+        "keyDrivers": [
+          "Driver reclassification gains legal/political traction in a major market",
+          "Gross Bookings growth decelerates to 10-12%",
+          "AV competitor (Waymo/Tesla) goes direct-to-consumer at scale",
+          "Operating margins stall below 15% as competitive pressure builds"
+        ]
+      },
+      {
+        "label": "Base",
+        "priceTarget": 122.0,
+        "probability": 55,
+        "methodology": "17x on $7.15 EPS (15% earnings growth, steady-state multiple, 3-year forward)",
+        "keyDrivers": [
+          "Gross Bookings growth stays above 15% through FY2029",
+          "Uber One penetration exceeds 40% in US Mobility",
+          "Advertising revenue becomes 10%+ of total",
+          "Buyback retires 3-5% of shares annually, compounding EPS growth",
+          "Operating margins expand to 16-18% as platform scales"
+        ]
+      },
+      {
+        "label": "Bull",
+        "priceTarget": 177.0,
+        "probability": 25,
+        "methodology": "22x on $8.05 EPS (18% earnings growth, market re-rates as platform compounder)",
+        "keyDrivers": [
+          "Gross Bookings growth accelerates above 20% driven by delivery + international",
+          "AV partnerships become a net revenue driver (Uber as the platform for all AV fleets)",
+          "Operating margins reach 20%+ as advertising and membership scale",
+          "Market re-rates Uber from 17x to 22x (platform multiple, not utility)",
+          "Buyback at 52-week lows is recognized as exceptionally accretive in hindsight"
+        ]
+      }
+    ],
+    "analysts": [
+      {"firm": "Needham", "rating": "Buy", "priceTarget": 109, "note": "Reaffirmed post-Q1; platform strength thesis intact"},
+      {"firm": "Stifel", "rating": "Buy", "priceTarget": 102, "note": "Raised from $94 on strong bookings momentum"},
+      {"firm": "UBS", "rating": "Buy", "priceTarget": null, "note": "Upgraded late May 2026; cites robotaxi partnership optionality"},
+      {"firm": "Consensus (97 analysts)", "rating": "Buy", "priceTarget": 105.04, "note": "Median target. Range: $75 (low) to $150 (high). 49% upside to median"}
+    ],
+    "entryPoints": [
+      {"level": "CHEAP", "ceiling": "< $60", "rationale": "Recession-grade pricing for a 35% ROE platform. Would require a macro or regulatory shock. If it hits here, it's a conviction add."},
+      {"level": "FAIR", "ceiling": "$60-$85", "rationale": "Current zone. 17.5x trailing for 18% grower with 35% ROE. Base case $122 implies 73% upside over 3 years. Add on weakness below $70."},
+      {"level": "RICH", "ceiling": "$85-$110", "rationale": "Approaching consensus target. Only add if earnings growth accelerates above 20% or AV partnerships become a confirmed revenue tailwind."},
+      {"level": "EXPENSIVE", "ceiling": "> $110", "rationale": "Above consensus. Requires bull case to justify. Trim toward base case. Exit above $150 or if GB growth decelerates below 12%."}
+    ],
+    "honestView": {
+      "summary": "UBER at $70.57 is a quality platform business at a value price — 17.5x trailing for a company growing revenue 18%, generating 35% ROE, and buying back stock aggressively at 52-week lows. The Q1 2026 revenue miss was noise (equity revaluation, not operations); the Gross Bookings beat and Q2 guidance raise are the signal. The market is over-discounting driver classification risk (litigated for 10 years, nowhere near resolution) while under-appreciating the compounding from Uber One membership, advertising, and the buyback.",
+      "bullCase": "If Gross Bookings compound at 18%+, Uber One penetration reaches 40%+ in the US, and the market eventually re-rates a 35% ROE compounder above 20x, UBER trades to $177 within 3 years. The AV catalyst is asymmetric upside: Uber doesn't need to build autonomous vehicles — it just needs to be the platform. Waymo going through Uber is better for Uber than Waymo going direct.",
+      "bearCase": "Driver reclassification that meaningfully increases costs without a fare-surcharge offset would compress margins and the multiple. If Gross Bookings growth decelerates from 19% to 10-12%, the base case shifts to ~$84 (14x on $6.00 EPS). The HMRC assessment ($1.8B) and competitive pressure from Lyft/DoorDash are manageable but additive headwinds. The bull case requires conviction that Dara navigates these risks as effectively as he's navigated the turnaround.",
+      "keyVariables": [
+        "1. Gross Bookings growth rate — the single most important metric. Q1 2026 at +19% is healthy. Watch for deceleration below 15%.",
+        "2. Operating margin trajectory — 14.6% in FY2025. Expansion above 16% would be bullish; contraction below 12% would be concerning.",
+        "3. Uber One penetration — >35% of US Mobility GB. Above 40% creates a genuine switching-cost moat vs Lyft/DoorDash.",
+        "4. Buyback pace — $7B authorization. Aggressive execution at $70 is highly accretive. Suspension without explanation is a kill condition.",
+        "5. AV partnership announcements — every Waymo, Tesla, or Zoox deal that routes through Uber strengthens the platform thesis.",
+        "6. Dara Khosrowshahi insider activity — Form 4s filed regularly. Watch for any acceleration in selling or unusual pattern."
+      ]
+    },
+    "priceDate": "2026-05-27",
+    "priceNote": "Closing price, NYSE (yfinance)"
+  },
+  "priceDate": "2026-05-27",
+  "priceSource": "NYSE closing price via yfinance"
+}

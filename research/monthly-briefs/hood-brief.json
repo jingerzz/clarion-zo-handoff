@@ -1,0 +1,119 @@
+{
+  "generated_at": "2026-05-27T17:55:00Z",
+  "period": "Q1 FY2026 (Quarter Ended March 2026)",
+  "gold_subscribers": "4.3M Gold subscribers (from Q1 2026 earnings, record high; +58% YoY run-rate continuing from FY2025)",
+  "arpu": "$171 ARPU (+40% YoY in FY2025; Q1 2026 update pending from 10-Q detail)",
+  "auc": "$322.1B Assets Under Custody (as of FY2025 year-end; +67% YoY); Q1 2026 level to be extracted from 10-Q",
+  "net_deposits": "$68.1B net deposits in FY2025 (+35% YoY); Q1 2026 reported $18B in net deposits (record quarter)",
+  "revenue": "Q1 2026: $1.07B (+15% YoY), missed estimates. FY2025: $4.61B (+15% YoY)",
+  "net_income": "Q1 2026: missed EPS estimates (rare double miss). FY2025: $1.90B net income (41.1% net margin)",
+  "op_margin": "38.5% operating margin (FY2025). Q1 2026 margin compression expected from crypto revenue decline",
+  "crypto_revenue": "Q1 2026: $134M crypto revenue, -47% YoY. Represents ~12.5% of Q1 revenue — significant concentration but declining as % of total",
+  "buyback": "$1.5B share repurchase authorization (May 2024). Active buyback at current prices is highly accretive",
+  "cash_position": "$19.3B cash vs $13.6B debt = $5.7B net cash (FY2025)",
+  "key_metrics_narrative": "Q1 2026 was a mixed quarter. Revenue grew 15% to $1.07B but missed estimates. Crypto revenue cratered 47% to $134M — the primary drag. Yet the structural story strengthened: 4.3M Gold subs (record), $18B net deposits (record), and the platform added AI agent trading capabilities in May 2026. The pullback from $153.86 to $75 (51% decline) prices in the crypto bear case. Gold subscriber trajectory remains the core thesis metric.",
+  "key_Risks": [
+    "Crypto revenue concentration: 12.5% of Q1 2026 revenue, -47% YoY. Sustained crypto winter would compress revenue and earnings meaningfully",
+    "Rate sensitivity: Net interest income is a major earnings driver. Fed rate cuts compress NII — need to quantify at 2% vs 4% fed funds",
+    "Regulatory exposure: SEC/FINRA enforcement, crypto delisting mandates, and PFOF regulation remain structural risks. 12+ subsidiary entities create compliance complexity",
+    "Competitive convergence: Schwab/Fidelity are building mobile-native experiences. If HOOD's Gen Z cohort ages into competitors, the growth thesis weakens",
+    "Vlad Tenev key-person risk: Founder-led with concentrated leadership. Departure or significant insider selling would signal thesis deterioration",
+    "AI agent platform risk: First-mover advantage in agentic finance is real but regulatory pushback on AI-automated trading is unexplored territory"
+  ],
+  "recent_filings": [
+    {"date": "2026-05-19", "form": "Form 4", "description": "Insider transaction — officer/director filing"},
+    {"date": "2026-05-18", "form": "Schedule 13G", "description": "Beneficial ownership report — large holder position"},
+    {"date": "2026-05-08", "form": "8-K", "description": "Item 5.02 — Departure of Directors or Certain Officers; Election of Directors"},
+    {"date": "2026-04-29", "form": "10-Q", "description": "Q1 2026 quarterly report (period ended March 31, 2026)"},
+    {"date": "2026-04-28", "form": "8-K", "description": "Items 2.02 and 9.01 — Q1 2026 earnings results release"},
+    {"date": "2026-03-24", "form": "8-K", "description": "Items 1.01, 2.03 — Entry into Material Definitive Agreement; Direct Financial Obligation"}
+  ],
+  "news": [
+    "Robinhood opens platform to AI agents for trading and credit card purchases — first major brokerage to do so (Reuters, May 27)",
+    "Trump discloses large stock purchases in Robinhood, Nvidia, Palantir — first time actively trading individual stocks while in office (mid-May)",
+    "Robinhood files confidentially for second public VC fund, targeting earlier-stage startups (Axios, May 11)",
+    "Robinhood's first venture fund IPO attracted 150,000+ retail investors (TechCrunch, May 6)",
+    "HOOD stock tanks 14% after Q1 2026 earnings miss — crypto revenue fell 47% YoY; rare double miss on revenue and EPS (TipRanks, Apr 29)",
+    "SEC eliminates Pattern Day Trader (PDT) rule — $25K minimum for day trading is gone, expanding HOOD's TAM (April 2026)"
+  ],
+  "management_highlights": "Vlad Tenev and team are executing an aggressive platform-expansion strategy: AI agent trading (first-mover in regulated agentic finance), venture fund IPOs (democratizing VC access), and international expansion (Bitstamp, Singapore). The Q1 2026 double miss was crypto-driven, not a platform decay signal — Gold subs hit 4.3M (record) and net deposits reached $18B (record). The HOOD Summit 2025 product pipeline (futures, short selling, index options, Legend desktop, Robinhood Social) shows a management team investing through the cycle rather than harvesting. The 8-K filed May 8 flags a director/officer change — worth monitoring.",
+  "analyst_Notes": "HOOD is a battleground stock. 18 analysts cover it: 15 Buy, 3 Hold, 0 Sell. Consensus target $104.53, implying 39% upside from $75.43. Post-earnings: Barclays cut to $82 (from $89), Needham to $85 (from $95), both maintaining Buy. Cantor Fitzgerald called the selloff overdone. Key divergence: the bulls see a platform compounding at 30%+ earnings growth with a Gen Z lock-in; the bears see a rate-sensitive fintech with crypto tail risk at 37x trailing. Monthly metrics to track: (1) Gold subscriber net adds, (2) ARPU trend (watch for crypto drag), (3) net deposit momentum, (4) AI agent adoption metrics, (5) insider selling patterns (Form 4s filed every few weeks). The AI agent catalyst is genuinely differentiated — no other major brokerage has announced similar capabilities.",
+  "valuation": {
+    "currentPrice": 75.43,
+    "marketCap": "$67.9B",
+    "enterpriseValue": "$62.2B (net cash ~$5.7B)",
+    "trailingPE": "36.6x",
+    "forwardPE": "27.6x",
+    "ntmRevenue": "$4.8-5.2B (consensus, post-Q1 miss downward revision)",
+    "probWeightedPT": 110.0,
+    "scenarios": [
+      {
+        "label": "Bear",
+        "priceTarget": 40.5,
+        "probability": 25,
+        "methodology": "20x on $1.5-1.7B earnings — crypto winter + multiple rate cuts compress NII and transaction revenue",
+        "keyDrivers": [
+          "Crypto revenue stays below $150M/quarter through FY2027",
+          "Fed cuts rates to 2-3%, NII compresses 25%+",
+          "Gold sub growth slows below 20% as penetration matures",
+          "ARPU declines below $150 as crypto trading activity fades"
+        ]
+      },
+      {
+        "label": "Base",
+        "priceTarget": 110.0,
+        "probability": 55,
+        "methodology": "30x on $2.8B FY2027 earnings — Gold subs grow to 5.5M, ARPU to $190, international contributes",
+        "keyDrivers": [
+          "Gold subs reach 5-5.5M by end of FY2027",
+          "ARPU stabilizes at $180-190 as subscription revenue offsets crypto volatility",
+          "AI agent platform drives incremental transaction volume",
+          "International expansion (Bitstamp, Singapore) contributes 5-10% of revenue",
+          "Buyback reduces share count 3-5% annually"
+        ]
+      },
+      {
+        "label": "Bull",
+        "priceTarget": 187.5,
+        "probability": 20,
+        "methodology": "35x on $4B+ earnings — Gold 7M+, ARPU $220+, crypto elevated, international at scale",
+        "keyDrivers": [
+          "Gold subs hit 7M+; ARPU exceeds $220 driven by Gold Card and crypto staking",
+          "AI agents become 10%+ of platform transaction volume",
+          "International contributes 15-20% of revenue",
+          "Crypto remains structurally elevated ($200M+/quarter)",
+          "Robinhood becomes the primary financial OS for Gen Z/millennials"
+        ]
+      }
+    ],
+    "analysts": [
+      {"firm": "Barclays", "rating": "Buy", "priceTarget": 82, "note": "Cut from $89 post-earnings; maintains Buy on platform strength"},
+      {"firm": "Needham", "rating": "Buy", "priceTarget": 85, "note": "Cut from $95; crypto miss is transient, platform thesis intact"},
+      {"firm": "Cantor Fitzgerald", "rating": "Buy", "priceTarget": null, "note": "Called the post-earnings selloff overdone"},
+      {"firm": "Consensus (18 analysts)", "rating": "Strong Buy", "priceTarget": 104.53, "note": "15 Buy, 3 Hold, 0 Sell. 39% upside to consensus target"}
+    ],
+    "entryPoints": [
+      {"level": "CHEAP", "ceiling": "< $50", "rationale": "Crypto-winter bear case fully priced. Gold sub growth + AI optionality effectively free. Asymmetric if crypto stabilizes above $150M/quarter."},
+      {"level": "FAIR", "ceiling": "$50-$85", "rationale": "Current zone. Base case $110 implies 46% upside. YOLO bucket sizing appropriate — small position, large upside optionality."},
+      {"level": "RICH", "ceiling": "$85-$120", "rationale": "Approaching base case fair value. Only add if Gold sub growth accelerates above 50% or AI agent revenue becomes material."},
+      {"level": "EXPENSIVE", "ceiling": "> $120", "rationale": "Above base case. Requires bull case conviction. Trim, do not add."}
+    ],
+    "honestView": {
+      "summary": "HOOD at $75 is a high-conviction platform bet with a crypto asterisk. The structural story (4.3M Gold subs, $322B AUC, $18B quarterly net deposits, AI agent platform) is as strong as ever. The Q1 2026 double miss was nearly 100% crypto-driven — the parts of the business HOOD controls (subscriptions, deposits, AUC, platform features) accelerated. The market is pricing the crypto bear case on a business that is steadily diversifying away from crypto dependency.",
+      "bullCase": "If Gold subs reach 5.5M+ by FY2027, ARPU holds $180+, and AI agent trading becomes a real revenue stream, HOOD earns $2.5-2.8B. At 28-32x (fintech growth multiple), that's $100-120 per share. If international contributes and crypto recovers, the bull case ($175-200) comes into view by FY2028. The $1.5B buyback at $75 is stealing the company from sellers.",
+      "bearCase": "If crypto revenue stays sub-$150M/quarter, rate cuts compress NII, and Gold sub growth decelerates below 20%, HOOD's earnings compress to $1.5-1.7B. At 20x (fintech derating), that's $38-43 — roughly where it traded in late 2024. The $5.7B net cash position provides a floor: even in the bear case, HOOD is a going concern with no solvency risk.",
+      "keyVariables": [
+        "1. Gold subscriber net adds per quarter (target: 200K+/quarter to stay on base-case trajectory)",
+        "2. ARPU trend ex-crypto (is subscription revenue growing fast enough to offset crypto volatility?)",
+        "3. AI agent platform adoption — revenue contribution and regulatory response",
+        "4. Net deposit momentum — $18B in Q1 is a record; quarterly $15B+ sustains the flywheel",
+        "5. Crypto revenue stabilization level — $134M in Q1 2026; base case assumes $150-200M/quarter",
+        "6. Insider selling patterns — Tenev and officers filing Form 4s regularly; watch for acceleration"
+      ]
+    },
+    "priceDate": "2026-05-27",
+    "priceNote": "Closing price, Nasdaq (yfinance)"
+  },
+  "priceDate": "2026-05-27",
+  "priceSource": "Nasdaq closing price via yfinance"
+}

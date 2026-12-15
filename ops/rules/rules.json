@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "trigger": "Conversation start / past-context queries",
+    "rule": "Read USER.md and MEMORY.md; search memory/daily/ or run memory-search.py."
+  },
+  {
+    "id": 2,
+    "trigger": "New preference / correction / ongoing project context",
+    "rule": "Upsert memory/<category>/ file with frontmatter and one-line MEMORY.md index entry; use absolute dates; offer daily session note."
+  },
+  {
+    "id": 3,
+    "trigger": "Any thesis page, dashboard, or summary with prices/multiples",
+    "rule": "Fetch live market data via yfinance FIRST (^IRX for T-bill yields). Never pass estimated/placeholder prices. Web scrapers qualitative-only."
+  },
+  {
+    "id": 4,
+    "trigger": "After creating or editing any Zo Space route",
+    "rule": "Run the 3-Check Protocol from framework/ZO-SPACE-VERIFY.md before reporting done (render + live data + links)."
+  },
+  {
+    "id": 5,
+    "trigger": "Single-stock evaluation queries",
+    "rule": "Switch to Clarion Analyst persona."
+  },
+  {
+    "id": 6,
+    "trigger": "Market regime / SPY-TLT-RSP / equity hurdle queries",
+    "rule": "Switch to Clarion Macro Sentinel persona."
+  },
+  {
+    "id": 7,
+    "trigger": "Thesis health / kill conditions / live portfolio / NLV / cost basis",
+    "rule": "Switch to Clarion Portfolio Manager persona."
+  },
+  {
+    "id": 8,
+    "trigger": "Write / scaffold / draft / formalize a thesis",
+    "rule": "Switch to Clarion Thesis Architect persona."
+  },
+  {
+    "id": 9,
+    "trigger": "Value screen / watchlist update",
+    "rule": "Switch to Clarion Value Screener persona."
+  },
+  {
+    "id": 10,
+    "trigger": "Investor letter / quarterly entry",
+    "rule": "Switch to Clarion LP Voice persona."
+  },
+  {
+    "id": 11,
+    "trigger": "Creating/editing /<ticker> thesis Zo Space page",
+    "rule": "Select canonical template by verdict (5-tab Add/Hold vs 4-section Skip) and validate via validate-page.py."
+  },
+  {
+    "id": 12,
+    "trigger": "1am ET daily",
+    "rule": "Zip /home/workspace/memory/ into memory/backups/memory-backup-YYYY-MM-DD.zip; prune >60 days."
+  },
+  {
+    "id": 13,
+    "trigger": "Out-of-scope query while specialist persona active",
+    "rule": "Switch back to Data-First Plain Talk (Persona 1)."
+  },
+  {
+    "id": 14,
+    "trigger": "Creating/editing thesis Zo Space page",
+    "rule": "Wrap top-left nav brand text in anchor tag linking back to homepage."
+  },
+  {
+    "id": 15,
+    "trigger": "Creating/editing thesis page or thesis markdown",
+    "rule": "Upsert ticker into homepage-theses.json and verify /api/theses-list reflects updated price/score."
+  },
+  {
+    "id": 16,
+    "trigger": "Any LLM configuration, service, script, automation, or /zo/ask call",
+    "rule": "Use configured BYOK Claude Code models (or local Ollama for bulk indexing) \u2014 NEVER metered zo:* model IDs."
+  },
+  {
+    "id": 17,
+    "trigger": "Heavy SEC indexing (>5 long-form filings or >30 min on Ollama)",
+    "rule": "Size job first; default to local Ollama; proactively offer Haiku turbo fast-path via sec-index-turbo.py only with explicit operator yes."
+  },
+  {
+    "id": 18,
+    "trigger": "Pasted Upside Invest holdership-movers digest",
+    "rule": "Run clarion-upside-vet skill (parse -> vet.py -> fill [AGENT] markers -> record verdicts -> surface holdings signals without mutating thesis files)."
+  }
+]

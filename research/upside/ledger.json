@@ -1,0 +1,320 @@
+{
+ "entries": [
+  {
+   "flag_date": "2026-09-07",
+   "ticker": "AVGO",
+   "sections": [
+    "flagged"
+   ],
+   "signals": "price -16.3% in 30d while panel bought: 83 buys vs 35 sells",
+   "price_at_flag": 357.895,
+   "lane": "holdings",
+   "suggested_verdict": "HOLDINGS-SIGNAL",
+   "final_verdict": "HOLDINGS-SIGNAL",
+   "fwd_30d_pct": null,
+   "fwd_30d_excess_pct": null,
+   "fwd_90d_pct": null,
+   "fwd_90d_excess_pct": null
+  },
+  {
+   "flag_date": "2026-09-07",
+   "ticker": "BB",
+   "sections": [
+    "flagged"
+   ],
+   "signals": "conviction percentile 98; holders average 435 days held",
+   "price_at_flag": 7.7,
+   "lane": "spec",
+   "suggested_verdict": "SPEC-REVIEW",
+   "final_verdict": "SKIP",
+   "fwd_30d_pct": null,
+   "fwd_30d_excess_pct": null,
+   "fwd_90d_pct": null,
+   "fwd_90d_excess_pct": null
+  },
+  {
+   "flag_date": "2026-09-07",
+   "ticker": "HONA",
+   "sections": [
+    "flagged",
+    "new"
+   ],
+   "signals": "NEW to panel: 0 -> 11 holders (2.14% of panel), 20 buys recorded; NEW: 0 -> 10 holders (1.95% of panel), 20 buys / 4 sells",
+   "price_at_flag": 161.01,
+   "lane": "spec",
+   "suggested_verdict": "SPEC-REVIEW",
+   "final_verdict": "SKIP",
+   "fwd_30d_pct": null,
+   "fwd_30d_excess_pct": null,
+   "fwd_90d_pct": null,
+   "fwd_90d_excess_pct": null
+  },
+  {
+   "flag_date": "2026-09-07",
+   "ticker": "OKLO",
+   "sections": [
+    "flagged",
+    "piling_in"
+   ],
+   "signals": "+0.99pp of panel in 30d; now 4.48% of panel (1-5% discovery band); 4.48% of panel (+0.96pp in 30d), holders 23 (+8 in 30d, +3 in 7d), 7 buys / 5 sells",
+   "price_at_flag": 41.27,
+   "lane": "spec",
+   "suggested_verdict": "SPEC-REVIEW",
+   "final_verdict": "SKIP",
+   "fwd_30d_pct": null,
+   "fwd_30d_excess_pct": null,
+   "fwd_90d_pct": null,
+   "fwd_90d_excess_pct": null
+  },
+  {
+   "flag_date": "2026-09-07",
+   "ticker": "QNT",
+   "sections": [
+    "flagged"
+   ],
+   "signals": "relative momentum 300.0, trend grade A+ (climbed D->A+ in 30d); price -15.2% in 30d while panel bought: 26 buys vs 2 sells",
+   "price_at_flag": 49.65,
+   "lane": "spec",
+   "suggested_verdict": "SPEC-REVIEW",
+   "final_verdict": "SKIP",
+   "fwd_30d_pct": null,
+   "fwd_30d_excess_pct": null,
+   "fwd_90d_pct": null,
+   "fwd_90d_excess_pct": null
+  },
+  {
+   "flag_date": "2026-09-07",
+   "ticker": "V",
+   "sections": [
+    "flagged"
+   ],
+   "signals": "top-quartile-by-Sharpe portfolios allocate 0.9pp more than bottom 75% (Upside 50 rebalance 2026-08-06)",
+   "price_at_flag": 375.07,
+   "lane": "value",
+   "suggested_verdict": "QUALITY-WATCH",
+   "final_verdict": "QUALITY-WATCH",
+   "fwd_30d_pct": null,
+   "fwd_30d_excess_pct": null,
+   "fwd_90d_pct": null,
+   "fwd_90d_excess_pct": null,
+   "gate_entry": {
+    "entry": 222.38,
+    "binding": "P/FCF",
+    "pct_below": -40.7
+   }
+  },
+  {
+   "flag_date": "2026-09-07",
+   "ticker": "SKHY",
+   "sections": [
+    "new"
+   ],
+   "signals": "NEW: 0 -> 19 holders (3.70% of panel), 26 buys / 9 sells",
+   "price_at_flag": 177.0,
+   "lane": "spec",
+   "suggested_verdict": "SPEC-REVIEW",
+   "final_verdict": "SKIP",
+   "fwd_30d_pct": null,
+   "fwd_30d_excess_pct": null,
+   "fwd_90d_pct": null,
+   "fwd_90d_excess_pct": null
+  },
+  {
+   "flag_date": "2026-09-07",
+   "ticker": "CCJ",
+   "sections": [
+    "new"
+   ],
+   "signals": "NEW: 0 -> 9 holders (1.75% of panel), 0 buys / 3 sells",
+   "price_at_flag": 100.74,
+   "lane": "value",
+   "suggested_verdict": "SKIP",
+   "final_verdict": "SKIP",
+   "fwd_30d_pct": null,
+   "fwd_30d_excess_pct": null,
+   "fwd_90d_pct": null,
+   "fwd_90d_excess_pct": null
+  },
+  {
+   "flag_date": "2026-09-07",
+   "ticker": "RVII",
+   "sections": [
+    "new"
+   ],
+   "signals": "NEW: 0 -> 9 holders (1.75% of panel), 28 buys / 1 sells",
+   "price_at_flag": 25.0,
+   "lane": "auto_skip",
+   "suggested_verdict": "SKIP",
+   "final_verdict": "SKIP",
+   "fwd_30d_pct": null,
+   "fwd_30d_excess_pct": null,
+   "fwd_90d_pct": null,
+   "fwd_90d_excess_pct": null
+  },
+  {
+   "flag_date": "2026-09-07",
+   "ticker": "RGTI",
+   "sections": [
+    "piling_in"
+   ],
+   "signals": "4.29% of panel (+1.24pp in 30d), holders 22 (+9 in 30d, +2 in 7d), 13 buys / 5 sells",
+   "price_at_flag": 15.2,
+   "lane": "spec",
+   "suggested_verdict": "SPEC-REVIEW",
+   "final_verdict": "SKIP",
+   "fwd_30d_pct": null,
+   "fwd_30d_excess_pct": null,
+   "fwd_90d_pct": null,
+   "fwd_90d_excess_pct": null
+  },
+  {
+   "flag_date": "2026-09-07",
+   "ticker": "OUST",
+   "sections": [
+    "piling_in"
+   ],
+   "signals": "2.53% of panel (+1.13pp in 30d), holders 13 (+7 in 30d, +4 in 7d), 10 buys / 1 sells",
+   "price_at_flag": 36.43,
+   "lane": "spec",
+   "suggested_verdict": "SPEC-REVIEW",
+   "final_verdict": "SKIP",
+   "fwd_30d_pct": null,
+   "fwd_30d_excess_pct": null,
+   "fwd_90d_pct": null,
+   "fwd_90d_excess_pct": null
+  },
+  {
+   "flag_date": "2026-09-07",
+   "ticker": "TXN",
+   "sections": [
+    "piling_in"
+   ],
+   "signals": "1.75% of panel (+0.82pp in 30d), holders 9 (+5 in 30d, +2 in 7d), 9 buys / 8 sells",
+   "price_at_flag": 258.44,
+   "lane": "value",
+   "suggested_verdict": "QUALITY-WATCH",
+   "final_verdict": "QUALITY-WATCH",
+   "fwd_30d_pct": null,
+   "fwd_30d_excess_pct": null,
+   "fwd_90d_pct": null,
+   "fwd_90d_excess_pct": null,
+   "gate_entry": {
+    "entry": 77.5,
+    "binding": "P/FCF",
+    "pct_below": -70.0
+   }
+  },
+  {
+   "flag_date": "2026-09-07",
+   "ticker": "DELL",
+   "sections": [
+    "piling_in"
+   ],
+   "signals": "2.34% of panel (+0.70pp in 30d), holders 12 (+5 in 30d, 0 in 7d), 6 buys / 4 sells",
+   "price_at_flag": 524.14,
+   "lane": "value",
+   "suggested_verdict": "SKIP",
+   "final_verdict": "SKIP",
+   "fwd_30d_pct": null,
+   "fwd_30d_excess_pct": null,
+   "fwd_90d_pct": null,
+   "fwd_90d_excess_pct": null
+  },
+  {
+   "flag_date": "2026-09-07",
+   "ticker": "CCO",
+   "sections": [
+    "moving_out"
+   ],
+   "signals": "0.19% of panel (-2.86pp in 30d), holders 1 (-12 in 30d), 0 buys / 0 sells",
+   "price_at_flag": 2.38,
+   "lane": "spec",
+   "suggested_verdict": "SPEC-REVIEW",
+   "final_verdict": "SKIP",
+   "fwd_30d_pct": null,
+   "fwd_30d_excess_pct": null,
+   "fwd_90d_pct": null,
+   "fwd_90d_excess_pct": null
+  },
+  {
+   "flag_date": "2026-09-07",
+   "ticker": "CRM",
+   "sections": [
+    "moving_out"
+   ],
+   "signals": "4.48% of panel (-2.56pp in 30d), holders 23 (-7 in 30d, -1 in 7d), 8 buys / 15 sells",
+   "price_at_flag": 259.23,
+   "lane": "holdings",
+   "suggested_verdict": "HOLDINGS-SIGNAL",
+   "final_verdict": "HOLDINGS-SIGNAL",
+   "fwd_30d_pct": null,
+   "fwd_30d_excess_pct": null,
+   "fwd_90d_pct": null,
+   "fwd_90d_excess_pct": null
+  },
+  {
+   "flag_date": "2026-09-07",
+   "ticker": "ENB",
+   "sections": [
+    "moving_out"
+   ],
+   "signals": "1.56% of panel (-1.26pp in 30d), holders 8 (-4 in 30d), 4 buys / 0 sells",
+   "price_at_flag": 50.09,
+   "lane": "value",
+   "suggested_verdict": "SKIP",
+   "final_verdict": "SKIP",
+   "fwd_30d_pct": null,
+   "fwd_30d_excess_pct": null,
+   "fwd_90d_pct": null,
+   "fwd_90d_excess_pct": null
+  },
+  {
+   "flag_date": "2026-09-07",
+   "ticker": "CNQ",
+   "sections": [
+    "moving_out"
+   ],
+   "signals": "0.97% of panel (-1.14pp in 30d), holders 5 (-4 in 30d), 0 buys / 1 sells",
+   "price_at_flag": 50.46,
+   "lane": "value",
+   "suggested_verdict": "DEEP-DIVE",
+   "final_verdict": "DEEP-DIVE",
+   "fwd_30d_pct": null,
+   "fwd_30d_excess_pct": null,
+   "fwd_90d_pct": null,
+   "fwd_90d_excess_pct": null
+  },
+  {
+   "flag_date": "2026-09-07",
+   "ticker": "PFE",
+   "sections": [
+    "moving_out"
+   ],
+   "signals": "2.73% of panel (-1.26pp in 30d), holders 14 (-3 in 30d, -1 in 7d), 7 buys / 9 sells",
+   "price_at_flag": 28.45,
+   "lane": "value",
+   "suggested_verdict": "SKIP",
+   "final_verdict": "SKIP",
+   "fwd_30d_pct": null,
+   "fwd_30d_excess_pct": null,
+   "fwd_90d_pct": null,
+   "fwd_90d_excess_pct": null
+  },
+  {
+   "flag_date": "2026-09-07",
+   "ticker": "HONAV",
+   "sections": [
+    "fully_exited"
+   ],
+   "signals": "EXITED: 6 -> 0 holders (was 1.41% of panel)",
+   "price_at_flag": null,
+   "lane": "unresolved",
+   "suggested_verdict": "SKIP",
+   "final_verdict": "SKIP",
+   "fwd_30d_pct": null,
+   "fwd_30d_excess_pct": null,
+   "fwd_90d_pct": null,
+   "fwd_90d_excess_pct": null
+  }
+ ]
+}
