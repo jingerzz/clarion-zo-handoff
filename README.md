@@ -89,3 +89,14 @@ Some runtime libraries and raw datasets live in dedicated repositories and are i
 - **`investment-research`** (private) — Proprietary SPY/TLT tactical color engine, stock-signals engine, `tape-research` skill, and FOMC intelligence lab.
 - **`fomc-research`** — Open FOMC primary-source corpus, policy regime truth table, and MCP server.
 - **`Muse-IR`** (private) — Institutional-portable skill and workflow package.
+
+---
+
+## License & Disclaimer
+
+This repository uses a dual license matching its mixed code and research contents:
+
+- **Code, skills, scripts, web routes, and operational frameworks** (`ops/`, `framework/`, `handoff/`, `architecture-specs/`): licensed under the **[MIT License](LICENSE)** — Copyright (c) 2026 Clarion Intelligence Systems LLC.
+- **Investment research, theses, letters, briefs, and essays** (`research/`): licensed under **[Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE-RESEARCH)** — Copyright (c) 2026 Clarion Intelligence Systems LLC. Attribution required on redistribution or adaptation.
+
+> **Disclaimer:** All content and software in this repository are provided strictly for informational, educational, and archival purposes and do not constitute investment, legal, or tax advice. Nothing here is a recommendation or solicitation to buy, sell, or hold any security. Provided "as is," without warranty or liability of any kind.
